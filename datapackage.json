@@ -1,0 +1,293 @@
+{
+  "profile": "data-package",
+  "name": "pr-agency-email-readiness-index",
+  "title": "PR & Communications Agency Email Readiness Index, 2026-12",
+  "version": "2026-12",
+  "created": "2026-12-13",
+  "homepage": "https://roimaxi.com/research/pr-agency-email-readiness-index",
+  "description": "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 621 PR, communications and marketing-communications agency domains, read from public DNS on 13 December 2026 and graded A to F. By ROI Maximizer. Canonical page: https://roimaxi.com/research/pr-agency-email-readiness-index",
+  "keywords": [
+    "dataset",
+    "public-relations",
+    "pr-agencies",
+    "email-security",
+    "dmarc",
+    "spf",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "ROI Maximizer",
+      "path": "https://roimaxi.com",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PRovoke Media Global Top 300 PR agencies 2026 (read 2026-12-12)",
+      "path": "https://www.provokemedia.com/ranking-and-data/global-pr-agency-rankings/2026-pr-agency-rankings/top-300"
+    },
+    {
+      "title": "O'Dwyer's 2026 PR firm rankings (read 2026-12-12)",
+      "path": "https://www.odwyerpr.com/pr_firm_rankings/independents.htm"
+    },
+    {
+      "title": "Clutch PR firms category, pages 1-20 (read 2026-12-12)",
+      "path": "https://clutch.co/pr-firms"
+    },
+    {
+      "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback), read 2026-12-13"
+    }
+  ],
+  "resources": [
+    {
+      "name": "pr-agency-email-readiness-index",
+      "path": "data/pr-agency-email-readiness-index.csv",
+      "title": "PR agency email readiness: one row per agency domain, 2026-12",
+      "description": "621 graded agency domains with grade and each check.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 110201,
+      "hash": "sha256:0302a059dcdb0205eff4386c610fa08a540ea322ba5b14e3aeb01e3337e3740b",
+      "schema": {
+        "fields": [
+          {
+            "name": "agency",
+            "type": "string"
+          },
+          {
+            "name": "domain",
+            "type": "string"
+          },
+          {
+            "name": "grade",
+            "type": "string"
+          },
+          {
+            "name": "hq_country",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "employees",
+            "type": "string"
+          },
+          {
+            "name": "size_band",
+            "type": "string"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "mx_provider",
+            "type": "string"
+          },
+          {
+            "name": "spf_all",
+            "type": "string"
+          },
+          {
+            "name": "spf_lookups",
+            "type": "number"
+          },
+          {
+            "name": "spf_over_limit",
+            "type": "string"
+          },
+          {
+            "name": "dmarc_policy",
+            "type": "string"
+          },
+          {
+            "name": "dmarc_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_rua",
+            "type": "string"
+          },
+          {
+            "name": "dkim_found",
+            "type": "string"
+          },
+          {
+            "name": "bimi",
+            "type": "string"
+          },
+          {
+            "name": "mta_sts",
+            "type": "string"
+          },
+          {
+            "name": "tls_rpt",
+            "type": "string"
+          },
+          {
+            "name": "checked",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pr-agency-email-readiness-aggregates",
+      "path": "data/pr-agency-email-readiness-aggregates.csv",
+      "title": "PR agency email readiness: totals by size, region and source, 2026-12",
+      "description": "Aggregates for 621 graded domains; no agency named. Shares are of graded domains.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2353,
+      "hash": "sha256:e551bf80b6631554e0c0d1c1bf2bd00d616e91eae3629a1d13d55277a8b8e097",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "agencies",
+            "type": "number"
+          },
+          {
+            "name": "graded",
+            "type": "number"
+          },
+          {
+            "name": "grade_a",
+            "type": "number"
+          },
+          {
+            "name": "grade_b",
+            "type": "number"
+          },
+          {
+            "name": "grade_c",
+            "type": "number"
+          },
+          {
+            "name": "grade_d",
+            "type": "number"
+          },
+          {
+            "name": "grade_f",
+            "type": "number"
+          },
+          {
+            "name": "grade_a_or_b_pct",
+            "type": "number"
+          },
+          {
+            "name": "grade_d_or_f_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_reject",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_quarantine",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_enforcing_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_none",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_none_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_missing",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_missing_pct",
+            "type": "number"
+          },
+          {
+            "name": "spf_missing",
+            "type": "number"
+          },
+          {
+            "name": "spf_multiple",
+            "type": "number"
+          },
+          {
+            "name": "spf_over_10_lookups",
+            "type": "number"
+          },
+          {
+            "name": "spf_any_error",
+            "type": "number"
+          },
+          {
+            "name": "spf_any_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "dkim_found_pct",
+            "type": "number"
+          },
+          {
+            "name": "bimi",
+            "type": "number"
+          },
+          {
+            "name": "mta_sts",
+            "type": "number"
+          },
+          {
+            "name": "mta_sts_enforce",
+            "type": "number"
+          },
+          {
+            "name": "tls_rpt",
+            "type": "number"
+          },
+          {
+            "name": "mx_google",
+            "type": "number"
+          },
+          {
+            "name": "mx_microsoft",
+            "type": "number"
+          },
+          {
+            "name": "mx_other",
+            "type": "number"
+          },
+          {
+            "name": "mx_none",
+            "type": "number"
+          },
+          {
+            "name": "fewer_than_20_graded",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
