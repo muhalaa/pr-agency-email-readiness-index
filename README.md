@@ -1,4 +1,4 @@
-# PR & Communications Agency Email Readiness Index, 2026-12
+# PR & Communications Agency Email Readiness Index, 2026-12b
 
 The public email records (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 1,051 PR, communications and marketing-communications agency domains, read from DNS and graded A to F. One row per agency, plus totals by size, region and source.
 
