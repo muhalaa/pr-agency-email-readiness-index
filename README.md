@@ -8,6 +8,7 @@ The public email records (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT r
 - **Source lists read:** 12 December 2026
 - **Records read:** 13 December 2026
 - **Licence:** CC BY 4.0 (see `LICENSE`)
+- **Also on:** Hugging Face, https://huggingface.co/datasets/muhalaa/pr-agency-email-readiness-index ; Kaggle, https://www.kaggle.com/datasets/moealhosni/pr-agency-email-readiness-index-2026-12
 - **Sister datasets:** the same checks on lead generation agencies (https://github.com/muhalaa/lead-generation-agency-email-readiness-index), US banks (https://github.com/muhalaa/us-bank-email-readiness-index), US credit unions (https://github.com/muhalaa/us-credit-union-email-readiness-index) and UK banks and building societies (https://github.com/muhalaa/uk-bank-email-readiness-index)
 
 ## What is in it
