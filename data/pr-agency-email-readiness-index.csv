@@ -1,178 +1,321 @@
 agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,spf_all,spf_lookups,spf_over_limit,dmarc_policy,dmarc_pct,dmarc_rua,dkim_found,bimi,mta_sts,tls_rpt,checked
 "(W)right On Communications",wrightoncomm.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "10 to 1 Public Relations",10to1pr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,reject,,yes,not found,no,no,no,2026-12-13
+"202 Digital Reputation",202digitalrep.com,A,"Spain","Rest of Europe","17","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "360PR+",360pr.plus,B,"United States","North America","50 - 249","50 to 249 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,3,no,none,100,no,yes,no,no,no,2026-12-13
+"3AW",3aw.es,B,"Spain","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "3E Public Relations",3epr.com,B,"United States","North America","8","1 to 9 employees","O'Dwyer's PR firm rankings",microsoft,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "3rd Coast PR",3rdcoastpr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"42 Racing SA",42racing.swiss,B,"Switzerland","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,6,no,none,,no,not found,no,no,no,2026-12-13
 "5WPR",5wpr.com,B,"United States","North America","250 - 999","250 or more employees","Clutch",microsoft,~all,7,no,none,,yes,yes,no,no,no,2026-12-13
 "72Point",72point.com,B,"United Kingdom","United Kingdom and Ireland","84","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"7C Com",7ccom.fr,A,"France","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,quarantine,,no,not found,no,no,no,2026-12-13
 "9Sail",9sail.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"a swedish agency",aswedishagency.com,B,"Sweden","Rest of Europe","2","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,no,not found,no,no,no,2026-12-13
+"ABCOMMUNICATION",abcommunication.be,D,"Belgium","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,yes,no,no,no,2026-12-13
+"Aberfield Communications",aberfield.com,B,"United Kingdom","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Achtung! Gruppe",achtung.de,A,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,8,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Action Global Communications Ltd",action-global.com,B,"Other (fewer than 10 in the index)","Rest of Europe","191","50 to 249 employees","PRovoke Media Global Top 300",other,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Activate Health",activatehealth.com,A,"","Not listed","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "Adfactors PR Pvt Ltd",adfactorspr.com,A,"Other (fewer than 10 in the index)","Asia-Pacific","1,507","250 or more employees","PRovoke Media Global Top 300",other,~all,10,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Admirate Growth Agency",admirates.com,B,"Norway","Rest of Europe","14","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,7,no,none,100,yes,yes,no,no,no,2026-12-13
 "Adoni Media Public Relations & Media Training",adonimedia.com.au,D,"Australia","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Affirm Agency",affirmagency.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,5,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Agence Bad Monkey",badmonkey.fr,B,"France","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",self,~all,3,no,none,100,yes,yes,no,no,no,2026-12-13
+"Agence bcom",agence-bcom.fr,B,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Agence hemisphere Sud",agencehemispheresud.fr,B,"France","Rest of Europe","14","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,no,not found,no,no,no,2026-12-13
+"Agence Hernani",agencehernani.com,B,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Agence Initiale",agence-initiale.fr,B,"France","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,100,yes,yes,no,no,no,2026-12-13
+"AGENCE KRP",lagencekr.com,D,"France","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Agence Madame KOTOBA",madamekotoba.fr,A,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,reject,,yes,not found,no,no,no,2026-12-13
+"Agence Massai",agence-massai.fr,C,"France","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",other,?all,4,no,none,,yes,not found,no,no,no,2026-12-13
+"agence Profile",agence-profile.com,B,"France","Rest of Europe","22","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,8,no,none,,no,yes,no,no,no,2026-12-13
+"Agence relations presse FB RP",fatmabenbrima.com,D,"France","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Agencia Fandom",agenciafandom.com,D,"Spain","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,reject,,yes,yes,no,no,no,2026-12-13
+"Agency M",agencym.no,D,"Norway","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Agent pekka",agentpekka.com,B,"Finland","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Agera PR",agerapr.se,A,"Sweden","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,5,no,reject,,no,yes,no,no,no,2026-12-13
+"Aim agency",aim-agency.com,A,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,2,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Airfoil Group",airfoilgroup.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,6,no,none,,no,not found,no,no,no,2026-12-13
 "AJ Marketing",ajmarketing.io,B,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Aker Ink",akerink.com,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",microsoft,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Akrete",akrete.com,B,"United States","North America","6","1 to 9 employees","O'Dwyer's PR firm rankings",google,~all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"ALANA",alanaconsultores.com,D,"Spain","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,yes,no,no,no,2026-12-13
+"Alder UK",alder-uk.com,B,"United Kingdom","United Kingdom and Ireland","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Alfred London",alfredlondon.com,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"All Colors of Communication",allcolorsofcommunication.com,B,"Belgium","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Allison Worldwide",allisonworldwide.com,A,"United States","North America","500","250 or more employees","PRovoke Media Global Top 300",proofpoint,~all,2,no,quarantine,,yes,yes,no,testing,no,2026-12-13
 "Alloy",alloycrew.com,B,"United States","North America","100","50 to 249 employees","O'Dwyer's PR firm rankings",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Alpha IR Group",alpha-ir.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",proofpoint,-all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Alpha Market Flow",alphamarketflow.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,reject,,yes,not found,no,no,no,2026-12-13
+"Alterbuzz",alterbuzz.com,D,"France","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,none,,yes,yes,no,no,no,2026-12-13
+"Altitude",altitudepr.co.uk,B,"United Kingdom","United Kingdom and Ireland","3","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,8,no,none,,yes,yes,no,no,no,2026-12-13
 "AM Web Insights Private Limited",amwebinsights.com,B,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
-"AMBITIOUS",ambitiouspr.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"Ambition Digital",ambitiondigital.co.uk,B,"United Kingdom","United Kingdom and Ireland","4","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,no,not found,no,no,no,2026-12-13
+"AMBITIOUS",ambitiouspr.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
 "AMD Digital",amd-digitalservices.com,D,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",self,~all,10,no,missing,,no,yes,no,no,no,2026-12-13
 "AMP3 Public Relations",amp3pr.com,A,"United States","North America","16","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"Amplify EventMarketing",amplifyeventmarketing.nl,D,"Netherlands","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Amplify Public Relations",amplifypublicrelations.com,F,"Canada","North America","Freelancer","1 to 9 employees","Clutch",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Amy Cuthbertson Associates",acapr.co.uk,F,"United Kingdom","United Kingdom and Ireland","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,,,no,missing,,no,not found,no,no,no,2026-12-13
+"ANDA Events",andaevents.com,B,"Spain","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Anderson Collaborative™",andersoncollaborative.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Antenna Group",antennagroup.com,A,"United States","North America","120","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,~all,8,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "APCO",apcoworldwide.com,A,"United States","North America","1153","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"Appeal PR",appealpr.com,D,"United Kingdom","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,5,no,missing,,no,not found,no,no,no,2026-12-13
+"appello Onlinemarketing",appello.at,D,"Austria","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "Archetype",archetype.co,B,"United States","North America","65","50 to 249 employees","PRovoke Media Global Top 300",microsoft,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
+"AREA",areacg.com,B,"Spain","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "Arfadia",arfadia.com,B,"Other (fewer than 10 in the index)","Asia-Pacific","50 - 249","50 to 249 employees","Clutch",google,~all,1,no,none,100,yes,not found,no,no,no,2026-12-13
 "Arketi Group",arketi.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,6,no,none,,no,yes,no,no,no,2026-12-13
+"ARMSTRONG",armstrong.space,A,"France","Rest of Europe","60","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Arrow Media, LLC",arrowatwork.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Ascend Agency",ascendagency.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,,,no,reject,,yes,yes,yes,no,no,2026-12-13
-"Aspectus",aspectusgroup.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",microsoft,-all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
+"Aspectus",aspectusgroup.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,-all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
+"Assisted",assisted.co.uk,B,"United Kingdom","United Kingdom and Ireland","22","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,no,not found,no,no,no,2026-12-13
 "Atlas Marketing",atlasstories.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,none,100,yes,yes,no,no,no,2026-12-13
 "Attention Comms, Inc.",attentioncomms.com,A,"United States","North America","8","1 to 9 employees","O'Dwyer's PR firm rankings",microsoft,~all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Aubergine",weareaubergine.com,F,"United Kingdom","United Kingdom and Ireland","9","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Ava Digital Agency",avadigitalagency.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Avaans Media PR",avaansmedia.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",microsoft,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Avance Comunicacion S.A.",avancecomunicacion.com,D,"Spain","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,5,no,missing,,no,not found,no,no,no,2026-12-13
 "Avenue Z",avenuez.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Avid Panda",avidpanda.com,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,-all,3,no,reject,100,yes,yes,no,no,no,2026-12-13
+"Awesomedia Group",awesomedia.org,F,"Finland","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",none,-all,0,no,missing,,no,not found,no,no,no,2026-12-13
+"Awise",awise.se,A,"Sweden","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"AWISEE.com",awisee.com,A,"Sweden","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Axicom",axicom.com,A,"Germany","Rest of Europe","400","250 or more employees","Sortlist PR category (UK and Europe)",proofpoint,~all,6,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Babel PR",babelpr.com,A,"United Kingdom","United Kingdom and Ireland","24","10 to 49 employees","PRovoke Media Global Top 300",google,-all,3,no,reject,,yes,yes,no,no,no,2026-12-13
+"BACANA COMMUNICATIONS",bacanacom.com,B,"Spain","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,none,,no,yes,no,no,no,2026-12-13
+"BACKSTAGE COMMUNICATION",backstagecom.be,A,"Belgium","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,8,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Baden Bower™",badenbower.com,B,"","Not listed","50 - 249","50 to 249 employees","Clutch",google,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "Bader Rutter",bader-rutter.com,A,"United States","North America","40","10 to 49 employees","PRovoke Media Global Top 300",microsoft,~all,5,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Bader Rutter",baderrutter.com,B,"United States","North America","40","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,,5,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Bake Agency",bakeagency.it,B,"Italy","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Ballou",balloupr.com,A,"France","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Banksia Strategic Partners",banksiastrategicpartners.com.au,F,"Australia","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",none,,,no,none,,no,not found,no,no,no,2026-12-13
-"Bannerton",bannerton.com,B,"Other (fewer than 10 in the index)","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Bannerton",bannerton.com,B,"Ireland","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "Bastion Agency",bastionagency.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,5,no,reject,,yes,yes,no,yes,yes,2026-12-13
 "Bateman Group",bateman-group.com,D,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
+"bbrand",bbrand.biz,B,"Italy","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Bear Icebox Communications",bearicebox.com,C,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,?all,9,no,none,,no,yes,no,no,no,2026-12-13
 "Bebop Asia",bebop.asia,C,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,~all,13,yes,none,,no,yes,no,no,no,2026-12-13
 "Beehive Strategic Communication",beehivepr.biz,A,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",other,-all,7,no,quarantine,100,no,not found,no,no,no,2026-12-13
 "Believe Advertising & PR",believeadvertising.com,B,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,9,no,quarantine,90,yes,yes,no,no,no,2026-12-13
 "Bellmont Partners",bellmontpartners.com,C,"United States","North America","23","10 to 49 employees","O'Dwyer's PR firm rankings",other,~all,11,yes,none,,no,yes,no,no,no,2026-12-13
-"Berkeley Communications Group",berkeleypr.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",proofpoint,-all,9,no,reject,,yes,yes,no,no,no,2026-12-13
+"Bengelmedia",bengelmedia.nl,B,"Netherlands","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,10,no,none,,no,yes,no,no,no,2026-12-13
+"Bereuter Media GmbH",bereutermedia.de,B,"Germany","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,no,yes,no,no,no,2026-12-13
+"Berkeley Communications Group",berkeleypr.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch; Sortlist PR category (UK and Europe)",proofpoint,-all,9,no,reject,,yes,yes,no,no,no,2026-12-13
 "Best Online Reputation & Crisis Management Agency UK - Unitedpress.uk",unitedpress.uk,A,"United Kingdom","United Kingdom and Ireland","250 - 999","250 or more employees","Clutch",google,~all,1,no,quarantine,,no,yes,no,no,no,2026-12-13
-"Bettertrust",bettertrust.de,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,7,no,quarantine,50,yes,yes,no,no,no,2026-12-13
+"Bettertrust",bettertrust.de,B,"Germany","Rest of Europe","49","10 to 49 employees","PRovoke Media Global Top 300; Sortlist PR category (UK and Europe)",microsoft,-all,7,no,quarantine,50,yes,yes,no,no,no,2026-12-13
+"BEYOND UNIVERSE",beyonduniverse.es,B,"Spain","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "BIG FISH PR",bigfishpr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"big group",big-group.nl,A,"Netherlands","Rest of Europe","150","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,reject,100,yes,not found,no,no,no,2026-12-13
+"Billber",agenciabillber.es,A,"Spain","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"BINZ Consulting GmbH",binz-consulting.ch,A,"Switzerland","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Bird Marketing",bird.co.uk,B,"United Arab Emirates","Middle East and Africa","28","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,7,no,quarantine,,yes,yes,yes,enforce,yes,2026-12-13
+"bitSTUDIOS KG - Agentur Wien",bitstudios.at,A,"Austria","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",self,-all,2,no,quarantine,100,yes,not found,yes,no,no,2026-12-13
 "BizComPR",bizcompr.com,F,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,,,no,missing,,no,not found,no,no,no,2026-12-13
-"Blackspire Partners",blackspire.partners,A,"Other (fewer than 10 in the index)","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,7,no,reject,100,yes,yes,yes,no,no,2026-12-13
+"Blackspire Partners",blackspire.partners,A,"United Arab Emirates","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,7,no,reject,100,yes,yes,yes,no,no,2026-12-13
 "Blaze PR",blazepr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,none,100,no,yes,no,no,no,2026-12-13
 "BLD Marketing",bld-marketing.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,3,no,none,,yes,yes,no,no,no,2026-12-13
+"Bliss Studio",blissagency.it,B,"Italy","Rest of Europe","16","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "BLND PR",blndpr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,none,,no,yes,no,no,no,2026-12-13
+"Bloom Advertising Ltd.",thisisbloom.com,D,"Ireland","United Kingdom and Ireland","14","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
+"Bloxham PR",bloxhampr.com,D,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Blue Array - Specialist Organic Search Agency / SEO & GEO",bluearray.co.uk,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,9,no,none,90,no,yes,no,no,no,2026-12-13
 "Blue Badger",badger.blue,A,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Blue Totem",bluetotem.co,A,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Blue Tree",bluetree.ai,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,6,no,reject,100,no,yes,no,no,no,2026-12-13
+"Bluecell Comunicacion",bluecell.es,B,"Spain","Rest of Europe","82","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "BlueChip Communication",bluechipcommunication.com.au,A,"Australia","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "BlueFocus",bluefocus.com,D,"Other (fewer than 10 in the index)","Asia-Pacific","2,430","250 or more employees","PRovoke Media Global Top 300",other,-all,5,no,missing,,no,not found,no,no,no,2026-12-13
 "Boardroom PR",boardroompr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Bob Gold & Associates",bobgoldpr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Bodewell Group",bodewellgroup.com,A,"United States","North America","140","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,-all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"BOHMerang",bohmerang.de,A,"Germany","Rest of Europe","19","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Boldspace",boldspace.com,B,"United Kingdom","United Kingdom and Ireland","47","10 to 49 employees","PRovoke Media Global Top 300",microsoft,~all,9,no,none,,yes,yes,no,no,no,2026-12-13
 "Bolt PR",boltpr.com,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,-all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Bond and Barrel",bondandbarrel.ie,D,"Ireland","United Kingdom and Ireland","2","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "Boost Public Relations",boostpublicrelations.com,F,"United States","North America","2 - 9","1 to 9 employees","Clutch",none,-all,0,no,missing,,no,not found,no,no,no,2026-12-13
+"bop Communications GmbH",bopcom.ch,B,"Switzerland","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,none,,no,yes,no,no,no,2026-12-13
 "Borenstein Group, Inc.",borensteingroup.com,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,6,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Bospar",bospar.com,A,"United States","North America","74","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,3,no,quarantine,100,no,yes,no,no,no,2026-12-13
 "Bound to Prosper",boundtoprosper.com,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Bourgeois Web Design",bourgeois-ingenieur.ch,A,"Switzerland","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",self,-all,8,no,quarantine,,no,yes,no,no,no,2026-12-13
 "BOUTIQUE",weareboutique.co.uk,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
+"BrainZ Digital",brainz.digital,B,"United Kingdom","United Kingdom and Ireland","27","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,9,no,none,,no,yes,no,no,no,2026-12-13
 "BRAND",brandltd.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "BrandBomb PR",brandbombpr.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,none,100,yes,yes,no,no,no,2026-12-13
+"Brandfire",brandfire.ie,A,"Ireland","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Brandnation",brandnation.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Brandosaur",brandosaur.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,,,no,none,,no,not found,no,no,no,2026-12-13
 "Brands2Life",brands2life.com,A,"United Kingdom","United Kingdom and Ireland","190","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,6,no,reject,100,yes,yes,no,no,no,2026-12-13
 "BrandSavor",brandsavor.co,C,"United States","North America","2 - 9","1 to 9 employees","Clutch",proofpoint,~all,3,no,none,,no,not found,no,no,no,2026-12-13
 "Brandtelling",brandtelling.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Brandtopia Srl",brandtopia.it,A,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Break The Web",breaktheweb.agency,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,,,no,none,,no,not found,no,no,no,2026-12-13
 "Brenton Way",brentonway.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Brevity Marketing",brevity.marketing,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "BRG Communications",brgcommunications.com,B,"United States","North America","33","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",proofpoint,~all,5,no,none,,no,yes,no,no,no,2026-12-13
 "Bright Valley Marketing",brightvalleymarketing.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,reject,,yes,yes,no,no,no,2026-12-13
+"Bright8",bright8.nl,B,"Netherlands","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,no,yes,no,no,no,2026-12-13
+"Broadcast Revolution",broadcastrevolution.co.uk,A,"United Kingdom","United Kingdom and Ireland","16","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Brossman Communications",brossmancomms.com,F,"United Kingdom","United Kingdom and Ireland","3","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Brunswick Group",brunswickgroup.com,B,"United Kingdom","United Kingdom and Ireland","1,275","250 or more employees","PRovoke Media Global Top 300",mimecast,~all,6,no,quarantine,10,yes,yes,no,no,no,2026-12-13
+"Buck and Hound",buckandhound.ie,F,"Ireland","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Buehler und Buehler AG",buehler-buehler.ch,A,"Switzerland","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,3,no,reject,,yes,yes,no,no,no,2026-12-13
 "Bujou Studios",bujou.ca,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Bullion PR and Communication",bullionpr.com,D,"United Kingdom","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Burson",bursonglobal.com,A,"United States","North America","5,700","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
+"Burst Digital",burstdgtl.com,A,"United Kingdom","United Kingdom and Ireland","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Butler Associates, LLC",butlerpr.com,A,"United States","North America","7","1 to 9 employees","O'Dwyer's PR firm rankings",proofpoint,-all,4,no,quarantine,,yes,not found,no,no,no,2026-12-13
+"Butragueno und Bottlaender",butragueno-bottlander.com,D,"Spain","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Buttonwood Communications Group",buttonwoodpr.com,D,"United States","North America","5","1 to 9 employees","O'Dwyer's PR firm rankings",proofpoint,-all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Buzz Dealer",buzzdealer.com,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,quarantine,25,yes,yes,no,no,no,2026-12-13
+"Buzz PR Norway",buzzpr.no,F,"Norway","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"BYGGER",bygger.fr,B,"France","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,not found,no,no,no,2026-12-13
+"C-Matrix Communications AG",cmatrix.ch,A,"Switzerland","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,,no,yes,no,no,no,2026-12-13
 "C+C",cplusc.com,B,"United States","North America","110","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,8,no,none,,yes,yes,no,no,no,2026-12-13
 "Cadence SEARCH",cadenceseo.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,100,yes,yes,yes,no,no,2026-12-13
+"Caine Strategies",cainestrategies.com,B,"United Kingdom","United Kingdom and Ireland","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Calacus",calacus.com,B,"United Kingdom","United Kingdom and Ireland","3","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Caliber Corporate Advisers",calibercorporate.com,F,"United States","North America","40","10 to 49 employees","O'Dwyer's PR firm rankings",google,,,no,missing,,no,yes,no,no,no,2026-12-13
 "Camargue Group",camargue.uk,B,"United Kingdom","United Kingdom and Ireland","108","50 to 249 employees","PRovoke Media Global Top 300",other,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"CamdenMedia",c-m.media,F,"Germany","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Camron Global",camronglobal.com,B,"United Kingdom","United Kingdom and Ireland","57","50 to 249 employees","PRovoke Media Global Top 300",microsoft,~all,10,no,none,,yes,yes,no,no,no,2026-12-13
+"Cannon PR",cannonpr.co.uk,C,"United Kingdom","United Kingdom and Ireland","2","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,11,yes,none,,no,yes,no,no,no,2026-12-13
+"CAON Public Relations S.r.l.",caonpr.com,B,"Italy","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,none,,no,not found,no,no,no,2026-12-13
+"Captivate",captivatemedia.se,B,"Sweden","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Carmichael Lynch Relate",carmichaellynch.com,F,"United States","North America","","Size not listed","PRovoke Media Global Top 300",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Cartel Agency",cartel.agency,B,"Belgium","Rest of Europe","65","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Cascade Communications",cascadecomms.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "CashmanKatz",cashmankatz.com,B,"United States","North America","30","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,6,no,none,,yes,yes,no,no,no,2026-12-13
+"CAT Communications",catcom.at,B,"Austria","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,no,not found,no,no,no,2026-12-13
+"CCAW PR und Text",ccaw-pr.de,A,"Germany","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",self,-all,3,no,quarantine,,no,yes,no,no,no,2026-12-13
 "CCOM Group",ccomgroupinc.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Champion",championmgt.com,D,"United States","North America","43","10 to 49 employees","O'Dwyer's PR firm rankings",other,~all,14,yes,missing,,no,yes,no,no,no,2026-12-13
 "CHANGES",changes.agency,D,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "Channel V Media",channelvmedia.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",other,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Charly PR",charlypr.com,B,"Belgium","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,100,yes,yes,no,no,no,2026-12-13
+"Cherish PR",cherishpr.com,D,"United Kingdom","United Kingdom and Ireland","25","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "Chicago Star Media",chicagostaragency.com,F,"United States","North America","2 - 9","1 to 9 employees","Clutch",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Chirp",chirppr.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",proofpoint,~all,5,no,missing,,no,not found,no,no,no,2026-12-13
 "CIM Inc PR",cimincorporated.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",microsoft,-all,3,no,none,,yes,not found,no,no,no,2026-12-13
+"Circulate Digital",circulatedigital.com,A,"United Kingdom","United Kingdom and Ireland","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"CIRCULO DE COMUNICACION",circulodecomunicacion.com,D,"Spain","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "Citizen Relations",citizenrelations.com,B,"United States","North America","","Size not listed","PRovoke Media Global Top 300",google,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Citypress",citypress.co.uk,A,"United Kingdom","United Kingdom and Ireland","108","50 to 249 employees","PRovoke Media Global Top 300",microsoft,~all,2,no,quarantine,,no,yes,no,no,no,2026-12-13
-"Claneo GmbH",claneo.com,B,"Germany","Rest of Europe","50 - 249","50 to 249 employees","Clutch",microsoft,-all,10,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Claneo GmbH",claneo.com,B,"Germany","Rest of Europe","50 - 249","50 to 249 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,-all,10,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Clarient Global",clarient.global,A,"","Not listed","2 - 9","1 to 9 employees","Clutch",microsoft,-all,3,no,reject,,yes,yes,no,no,no,2026-12-13
 "Clarion",clarioncomms.co.uk,A,"United Kingdom","United Kingdom and Ireland","-","Size not listed","PRovoke Media Global Top 300",proofpoint,~all,2,no,reject,,yes,yes,no,no,no,2026-12-13
-"Clarity Global",clarity.global,A,"United Kingdom","United Kingdom and Ireland","70","50 to 249 employees","PRovoke Media Global Top 300",google,~all,7,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Clarity Global",clarity.global,A,"United Kingdom","United Kingdom and Ireland","70","50 to 249 employees","PRovoke Media Global Top 300; Sortlist PR category (UK and Europe)",google,~all,7,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Clearbox",clearboxcommunications.com,D,"United Kingdom","United Kingdom and Ireland","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"ClickClick.ch",clickclick.ch,B,"Switzerland","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,yes,not found,no,no,no,2026-12-13
 "Clickstrike",clickstrike.com,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Clickworthy Digital Marketing",clickworthy.io,B,"Canada","North America","2 - 9","1 to 9 employees","Clutch",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"Clive Reeves Public Relations",reeves.agency,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Cloudberry Communications AB",cloudberry.se,A,"Sweden","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,4,no,reject,100,yes,yes,no,no,no,2026-12-13
+"Coco Solution",cocosolution.com,A,"Spain","Rest of Europe","27","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,reject,,yes,yes,no,no,no,2026-12-13
+"Code M",codem-marketing.com,B,"France","Rest of Europe","2","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "CoDigital, inc.",codigital.co.jp,A,"Other (fewer than 10 in the index)","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,7,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Cognito",cognitomedia.com,B,"United States","North America","85","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,-all,10,no,none,,no,yes,no,no,no,2026-12-13
 "Coinband",coinband.io,A,"Other (fewer than 10 in the index)","Rest of Europe","50 - 249","50 to 249 employees","Clutch",google,~all,7,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Coinbound",coinbound.io,C,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,,19,yes,none,100,yes,yes,no,no,no,2026-12-13
+"comcepta GmbH",comcepta.de,A,"Germany","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,reject,,yes,yes,no,no,no,2026-12-13
 "CommCentric Solutions",commcentric.com,A,"United States","North America","9","1 to 9 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Commly",commly.io,B,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "CommsCo",thecommsco.com,D,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,~all,6,no,missing,,no,not found,no,no,no,2026-12-13
 "Communications Strategy Group (CSG®)",wearecsg.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",mimecast,~all,2,no,none,,yes,not found,no,no,no,2026-12-13
 "COMO Creatives",comocreatives.com,B,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "comprisma GmbH",comprisma.de,A,"Germany","Rest of Europe","10 - 49","10 to 49 employees","Clutch",microsoft,-all,6,no,quarantine,100,no,yes,no,no,no,2026-12-13
+"Comunicare Marketing 360",comunicare.es,B,"Spain","Rest of Europe","27","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Concept Communications",conceptcommunications.co.uk,B,"United Kingdom","United Kingdom and Ireland","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Concrete Media",concrete.media,B,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "Content Collision",contentcollision.co,A,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",other,~all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Contentway Group B.V.",contentway.nl,B,"Netherlands","Rest of Europe","80","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,~all,4,no,none,,yes,yes,no,testing,yes,2026-12-13
+"ConTesta",agenciacontesta.com,A,"Spain","Rest of Europe","13","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Coopr",coopr.be,A,"Belgium","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Copenhagen Event Company",copenhageneventcompany.dk,F,"Denmark","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Corporate Ink",corporateink.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",mimecast,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Corris AG",corris.ch,B,"Switzerland","Rest of Europe","35","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,4,no,none,,yes,not found,no,no,no,2026-12-13
+"Cose Agency",coseagency.com,B,"Italy","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,6,no,none,,no,not found,no,no,no,2026-12-13
+"Counter - Story first agency",counter.nl,B,"Netherlands","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,none,,yes,yes,no,no,no,2026-12-13
 "Coyne Public Relations",coynepr.com,B,"United States","North America","143","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Crackle PR",cracklepr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",proofpoint,-all,5,no,quarantine,,yes,not found,no,no,no,2026-12-13
+"Creatisan",creatisanltd.com,F,"United Kingdom","United Kingdom and Ireland","11","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Creative Mindworks",creativemindworks.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "CreativeRace",creativerace.co.uk,B,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",microsoft,~all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Cromomedia",cromomedia.es,B,"Spain","Rest of Europe","17","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,9,no,none,,no,yes,no,no,no,2026-12-13
 "Crosby",crosbymarketing.com,A,"United States","North America","116","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,~all,3,no,reject,,yes,yes,no,no,no,2026-12-13
+"CROSS GLOBAL EVENT",cgevent.fr,F,"France","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Crowe PR",crowepr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,7,no,quarantine,,yes,yes,no,no,no,2026-12-13
-"Cryptic",crypticweb3.com,B,"Other (fewer than 10 in the index)","Middle East and Africa","50 - 249","50 to 249 employees","Clutch",google,~all,11,yes,quarantine,,no,yes,no,no,no,2026-12-13
+"Crux Comms",cruxcomms.se,D,"Sweden","Rest of Europe","2","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Cryptic",crypticweb3.com,B,"United Arab Emirates","Middle East and Africa","50 - 249","50 to 249 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,11,yes,quarantine,,no,yes,no,no,no,2026-12-13
 "CS Brand Group",csbg.co,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,2,no,missing,,no,yes,yes,no,no,2026-12-13
-"Cullen Communications",cullencommunications.ie,B,"Other (fewer than 10 in the index)","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"Cullen Communications",cullencommunications.ie,B,"Ireland","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "CURA Strategies",curastrategies.com,B,"United States","North America","23","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"D'M and S",dms.be,B,"Belgium","Rest of Europe","80","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,-all,9,no,none,100,yes,yes,no,no,no,2026-12-13
 "Dani Levy Communications",danilevy.co.il,F,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Dare Studio Milano",darestudio.it,B,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,none,,no,yes,no,no,no,2026-12-13
+"De Bruijn PR",debruijnpr.nl,B,"Netherlands","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,none,,no,not found,no,no,no,2026-12-13
 "Dederichs Reinecke & Partner",dr-p.de,B,"Germany","Rest of Europe","10 - 49","10 to 49 employees","Clutch",other,-all,4,no,none,,yes,not found,no,no,no,2026-12-13
+"Deep Marketing",deepmarketing.it,A,"Italy","Rest of Europe","22","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,7,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Defamation Defenders",defamationdefenders.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,,yes,not found,no,no,no,2026-12-13
+"Definima",definima.com,B,"France","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "Definition",thisisdefinition.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",microsoft,-all,2,no,reject,,yes,yes,no,enforce,yes,2026-12-13
 "Detutu Media",detutumedia.com,F,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,,,no,missing,,no,yes,no,no,no,2026-12-13
+"Dialect, Inc.",dialectinc.com,C,"United Kingdom","United Kingdom and Ireland","45","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,not found,no,no,no,2026-12-13
 "Digital PR GLOBAL",digital-pr.ai,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "DIGITAL REVAMP",digitalrevamp.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,7,no,none,,no,yes,no,no,no,2026-12-13
 "Digital Trails",digitaltrails.co.uk,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,-all,2,no,none,25,yes,yes,no,no,no,2026-12-13
+"Digitalique B.V.",digitalique.nl,A,"Netherlands","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Digitaloft",digitaloft.co.uk,B,"United Kingdom","United Kingdom and Ireland","66","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,none,,yes,yes,no,no,no,2026-12-13
+"dijitul",dijitul.uk,A,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Diplomatiq Communications & Fundraising",diplomatiq.io,F,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Directive",directiveconsulting.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,5,no,quarantine,10,yes,yes,no,no,no,2026-12-13
 "DISRUPT PR",disruptpr.com,C,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,not found,no,no,no,2026-12-13
 "DKC",dkcnews.com,A,"United States","North America","210","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Do Digital Agency",dodigitalagency.com,F,"United Kingdom","United Kingdom and Ireland","22","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"DOK30 Communicatie",dok30.nl,B,"Netherlands","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,none,,no,not found,no,no,no,2026-12-13
 "Don't Be A Little Pitch",dontbealittlepitch.com,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Don't Cry Wolf",dontcrywolf.com,D,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"DONE BY US - CREATIVE AGENCY",donebyus.agency,A,"Belgium","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Dukas Linden Public Relations",dlpr.com,D,"United States","North America","34","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,2,no,missing,,no,yes,no,no,no,2026-12-13
+"Dupont Lewis",dupontlewis.com,B,"France","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,100,no,not found,no,no,no,2026-12-13
+"dyjaho",dyjaho.ie,F,"Ireland","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"e:command",ecommand.co.uk,B,"United Kingdom","United Kingdom and Ireland","16","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"EAST CREATIVE SL",eastglobal.es,D,"Spain","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "Eberly & Collard Public Relations",eberlycollardpr.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"echolot public relations",echolot-pr.de,D,"Germany","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,missing,,no,yes,no,no,no,2026-12-13
 "ECHOS Brand Communications",echoscomm.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,,no,not found,no,no,no,2026-12-13
+"Ecoteers",ecoteers.nl,D,"Netherlands","Rest of Europe","45","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,missing,,no,yes,no,no,no,2026-12-13
 "Edelman",edelman.com,A,"United States","North America","5964","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
 "Edge45",edge45.co.uk,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
+"EHRENBERG Kommunikation",ehrenberg-kommunikation.com,F,"Denmark","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",other,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Electrify Social",electrifysocial.com,A,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Elevate Communication",elevatecom.com.au,D,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",microsoft,-all,18,yes,missing,,no,yes,no,no,no,2026-12-13
 "eMac Media",emacmedia.co,B,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"Empica",empica.com,B,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Energy PR",energypr.co.uk,B,"United Kingdom","United Kingdom and Ireland","11","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,3,no,none,,no,not found,no,no,no,2026-12-13
 "Engel & Zimmermann",engel-zimmermann.de,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",other,-all,6,no,none,,yes,yes,no,no,no,2026-12-13
+"Enigma",enigma.swiss,B,"Switzerland","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "Envision Health",envisionmarketingpr.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",microsoft,~all,5,no,none,,no,not found,no,no,no,2026-12-13
 "EPOS Marketing",epos-marketing.com,B,"Germany","Rest of Europe","10 - 49","10 to 49 employees","Clutch",microsoft,~all,2,no,none,,yes,not found,no,no,no,2026-12-13
+"ESCAL Consulting",escalconsulting.com,A,"France","Rest of Europe","35","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,4,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "Esquire Digital",esquiredigital.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Essential Content",essentialcontent.co.uk,B,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,5,no,none,,no,not found,no,no,no,2026-12-13
-"EVERCOM Comunicación y Relaciones públicas",evercom.es,B,"Other (fewer than 10 in the index)","Rest of Europe","127","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,6,no,none,,no,yes,no,no,no,2026-12-13
+"EVERCOM Comunicación y Relaciones públicas",evercom.es,B,"Spain","Rest of Europe","127","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,6,no,none,,no,yes,no,no,no,2026-12-13
+"Evergreen Media AR GmbH",evergreen.media,B,"Austria","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,reject,10,yes,yes,no,no,no,2026-12-13
+"EVERNINE",evernine.de,B,"Germany","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,6,no,none,,no,yes,no,no,no,2026-12-13
 "EvolveMKD",evolvemkd.com,B,"United States","North America","21","10 to 49 employees","PRovoke Media Global Top 300",other,-all,4,no,none,,no,yes,no,no,no,2026-12-13
+"Expansion",expansion.be,A,"Belgium","Rest of Europe","38","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,6,no,reject,,no,yes,no,no,no,2026-12-13
+"EyesOnSolution",eyesonsolution.com,B,"Ireland","United Kingdom and Ireland","26","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Fabled Labs",fabledlabs.co,D,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Factivity",factivity.be,B,"Belgium","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Fade Proof",fade-proof.com,F,"Netherlands","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Fahlgren Mortine",fahlgrenmortine.com,B,"United States","North America","200","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,1,no,none,,yes,not found,no,no,no,2026-12-13
+"Fairplay Comunicacion",fairplaycom.com,D,"Spain","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,?all,3,no,missing,,no,yes,no,no,no,2026-12-13
 "Faktenkontor Gruppe",faktenkontor.de,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "Faktor 3",faktor3.de,A,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,~all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Falls & Co",fallsandco.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",other,~all,14,yes,quarantine,100,yes,yes,no,no,no,2026-12-13
@@ -180,109 +323,182 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "Feintuch Communications",feintuchcommunications.com,F,"United States","North America","4","1 to 9 employees","O'Dwyer's PR firm rankings",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Fenton",fenton.com,A,"United States","North America","95","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,~all,6,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "FGS",fgsglobal.com,B,"United States","North America","1,605","250 or more employees","PRovoke Media Global Top 300",proofpoint,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"FHCOM Influence et reputation",fhcom.net,B,"France","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Fifth & Cor",fifthandcor.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Fifth Ring",fifthring.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",google,~all,3,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Figure8",figure8.be,B,"Belgium","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "FINN Partners",finnpartners.com,A,"United States","North America","1300","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",proofpoint,~all,7,no,reject,100,yes,yes,yes,enforce,yes,2026-12-13
-"Finsquared",finsquared.com,B,"","Not listed","2 - 9","1 to 9 employees","Clutch",other,~all,13,yes,reject,,no,not found,no,no,no,2026-12-13
-"Finzel Public Relations, S.L.",finzelpr.com,D,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",self,~all,2,no,missing,,no,yes,no,no,no,2026-12-13
+"Finsquared",finsquared.com,F,"","Not listed","2 - 9","1 to 9 employees","Clutch",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Finzel Public Relations, S.L.",finzelpr.com,D,"Spain","Rest of Europe","2 - 9","1 to 9 employees","Clutch",self,~all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "Firecracker PR",firecrackerpr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "fischerAppelt",fischerappelt.de,A,"Germany","Rest of Europe","560","250 or more employees","PRovoke Media Global Top 300",google,~all,6,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Five not 10",fivenot10.co.uk,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",other,-all,4,no,reject,,no,yes,no,no,no,2026-12-13
+"FKDESIGN",fkdesign.it,B,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Flashlight Marketing LLC",flashlightmarketing.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "FleishmanHillard",fleishmanhillard.com,D,"United States","North America","3,500","250 or more employees","PRovoke Media Global Top 300",none,-all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Flipp Advertising Inc.",flippadvertising.com,D,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "For The Win Media",forthewin.media,D,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"ForeFront Group",forefrontsports.ie,D,"Ireland","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Fort et Clair",fortetclair.fr,B,"France","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,no,yes,no,no,no,2026-12-13
+"Forza!",forza.ie,B,"Ireland","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Fox Agency",fox.agency,A,"United Kingdom","United Kingdom and Ireland","70","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Fox Group PR",foxgrouppr.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Fractional Teams",fractionalteams.com,B,"United Kingdom","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,3,no,none,,no,yes,no,no,no,2026-12-13
 "French/West/Vaughan",fwv-us.com,B,"United States","North America","139","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,~all,8,no,none,,no,yes,no,no,no,2026-12-13
 "Freuds",freuds.com,A,"United Kingdom","United Kingdom and Ireland","284","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,6,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "front + centre",frontandcentre.co,F,"Canada","North America","2 - 9","1 to 9 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Frontpage PR and Communications",frontpage.dk,D,"Denmark","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",google,-all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "FTI Consulting",fticonsulting.com,B,"United States","North America","907","250 or more employees","PRovoke Media Global Top 300",mimecast,~all,10,no,none,,yes,not found,no,no,no,2026-12-13
 "Full Fat",wearefullfat.com,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,no,not found,no,no,no,2026-12-13
+"Fullframe Creative Agency",fullframe.ch,B,"Switzerland","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,?all,3,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Fullstop Public Relations",fullstoppr.com,B,"Germany","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,11,yes,quarantine,,no,not found,no,no,no,2026-12-13
 "FunkyMEDIA",funkymedia.pl,D,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",self,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Furia Rubel",furiarubel.com,B,"United States","North America","12","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,2,no,none,,no,yes,no,no,no,2026-12-13
 "G&S Business Communications",gsimcg.com,A,"United States","North America","151","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "G&S Integrated Marketing Communications Group",gscommunications.com,A,"United States","North America","151","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,5,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Gabrielle Shaw Communications",gabrielleshaw.com,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Gateway Group",gateway-grp.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",barracuda,~all,3,no,none,,yes,not found,no,no,no,2026-12-13
-"Geelmuyden Kiese",gknordic.com,B,"Other (fewer than 10 in the index)","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,9,no,none,,yes,yes,no,no,no,2026-12-13
+"Geelmuyden Kiese",gknordic.com,B,"Norway","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,9,no,none,,yes,yes,no,no,no,2026-12-13
+"Generate Media Sverige AB",mediakoncept.se,A,"Sweden","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Geoff Roy",planetwidecity.com,D,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"getpress",get-press.de,B,"Germany","Rest of Europe","45","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Glasmeyer Branding GmbH",glasmeyer-branding.de,D,"Germany","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,7,no,missing,,no,not found,no,no,no,2026-12-13
 "Global Gateway Advisors",globalgatewayadvisors.com,A,"United States","North America","25","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,~all,5,no,quarantine,100,yes,not found,no,no,no,2026-12-13
 "Global Situation Room, Inc.",globalsitroom.com,B,"United States","North America","12","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,1,no,none,,no,not found,no,no,no,2026-12-13
+"Globe Boss Digital Marketing Agency",globeboss.com,A,"Ireland","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",self,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"Globo Communication",globocommunication.com,D,"Italy","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,?all,0,no,missing,,no,not found,no,no,no,2026-12-13
 "Goldman McCormick PR",goldmanmccormick.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
 "Golin",golin.com,A,"United States","North America","1,750","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,5,no,reject,,yes,yes,no,no,no,2026-12-13
+"Gong Communications",gongcommunications.com,D,"United Kingdom","United Kingdom and Ireland","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Good Giant",goodgiant.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,10,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Gotoclient",gotoclient.com,D,"Spain","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,,1,no,none,,no,not found,no,no,no,2026-12-13
+"Gravitable",gravitable.co,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,100,no,yes,no,no,no,2026-12-13
+"Gravity",gravity.nl,A,"Netherlands","Rest of Europe","27","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Grazia Communications",graziacommunications.com,D,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "Great Scott",callusgreatscott.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,100,yes,yes,no,no,no,2026-12-13
+"Green Row",greenrow.co.uk,D,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,,,no,none,,no,not found,no,no,no,2026-12-13
 "Greentarget",greentarget.com,B,"United States","North America","60","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Gregory",gregoryagency.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"GRIP Agency AG",grip-agency.ch,D,"Switzerland","Rest of Europe","16","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,missing,,no,yes,no,no,no,2026-12-13
+"Groupe Intelligible",giesbert-mandin.fr,B,"France","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,3,no,none,,no,yes,no,no,no,2026-12-13
 "GroupLevinson Public Relations",grouplevinson.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",other,~all,2,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Grow Public Relations",growpublicrelations.com,D,"Other (fewer than 10 in the index)","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,,,no,none,100,yes,not found,no,no,no,2026-12-13
-"Growthack",growthack.io,B,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"GrowSocial Marketing und Media",growsocialmedia.nl,B,"Netherlands","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,10,no,none,,no,yes,no,no,no,2026-12-13
+"Growth Division",growth-division.com,D,"United Kingdom","United Kingdom and Ireland","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,none,,yes,yes,no,no,no,2026-12-13
+"Growthack",growthack.io,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "GrowthExpertz",growthexpertz.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
-"H/Advisors",h-advisors.global,A,"Other (fewer than 10 in the index)","Rest of Europe","752","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,8,no,reject,,yes,not found,no,no,yes,2026-12-13
+"Gruppe am Park GmbH",gruppe-am-park.at,B,"Austria","Rest of Europe","22","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"H/Advisors",h-advisors.global,A,"France","Rest of Europe","752","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,8,no,reject,,yes,not found,no,no,yes,2026-12-13
 "haebmau",haebmau.de,A,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",other,-all,6,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Hahm Partners",hahmpartners.com,B,"Other (fewer than 10 in the index)","Asia-Pacific","225","50 to 249 employees","PRovoke Media Global Top 300",other,-all,0,no,none,,no,not found,no,no,no,2026-12-13
 "Hanover Communications",gullers.se,B,"United Kingdom","United Kingdom and Ireland","","Size not listed","PRovoke Media Global Top 300",microsoft,~all,10,no,none,100,yes,yes,no,no,no,2026-12-13
 "Hanover Communications",hanovercomms.com,A,"United Kingdom","United Kingdom and Ireland","","Size not listed","PRovoke Media Global Top 300",mimecast,-all,4,no,reject,,yes,yes,no,testing,yes,2026-12-13
 "Harbinger Communications",harbingerideas.com,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,6,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Hard Beat Communications",hardbeatcommunications.com,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Harvard",harvard.co.uk,B,"United Kingdom","United Kingdom and Ireland","70","50 to 249 employees","Sortlist PR category (UK and Europe)",google,?all,10,no,reject,,yes,yes,no,no,no,2026-12-13
+"Hatch",hatchcommunications.co.uk,D,"United Kingdom","United Kingdom and Ireland","27","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "HAVAS PR Network",havaspr.com,A,"United States","North America","890","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,7,no,reject,,yes,not found,no,no,yes,2026-12-13
 "Hawaii PR",hawaiipr.com,F,"United States","North America","2 - 9","1 to 9 employees","Clutch",none,-all,0,no,missing,,no,not found,no,no,no,2026-12-13
+"Head On PR",headonpr.co.uk,B,"United Kingdom","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Headland Consultancy",headlandconsultancy.com,A,"United Kingdom","United Kingdom and Ireland","192","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,10,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Hemsworth Communications",hemsworthcommunications.com,B,"United States","North America","20","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,~all,8,no,none,,no,yes,no,no,no,2026-12-13
 "Hewes",hewescommunications.com,B,"United States","North America","9","1 to 9 employees","O'Dwyer's PR firm rankings",other,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Heyday Marketing",heydaymarketing.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",proofpoint,-all,8,no,none,,yes,yes,no,no,no,2026-12-13
+"Higher Ground UX Agency",ground.co.uk,D,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,missing,,no,not found,no,no,no,2026-12-13
 "Highlander Consulting Inc.",highlanderconsulting.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,,,no,none,,yes,yes,no,no,no,2026-12-13
 "Highwire",highwirepr.com,A,"United States","North America","252","250 or more employees","PRovoke Media Global Top 300",google,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Highwire",teamhighwire.com,A,"United States","North America","250","250 or more employees","O'Dwyer's PR firm rankings",google,~all,7,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Hope&Glory",hopeandglorypr.com,A,"United Kingdom","United Kingdom and Ireland","93","50 to 249 employees","PRovoke Media Global Top 300",google,-all,4,no,reject,100,yes,yes,no,no,no,2026-12-13
-"Hopscotch Groupe",hopscotchgroupe.com,C,"Other (fewer than 10 in the index)","Rest of Europe","840","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,11,yes,none,100,yes,yes,no,no,no,2026-12-13
+"Hopscotch Groupe",hopscotchgroupe.com,C,"France","Rest of Europe","840","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,11,yes,none,100,yes,yes,no,no,no,2026-12-13
 "Hot House Digital",hothousedigital.co.uk,B,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",other,~all,3,no,none,,no,not found,no,no,no,2026-12-13
 "Hotwire",hotwireglobal.com,A,"United States","North America","258","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,-all,8,no,reject,,yes,yes,no,no,no,2026-12-13
+"Hotwire Spain",hotwireglobal.es,D,"Spain","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",none,-all,0,no,reject,,yes,not found,no,no,no,2026-12-13
+"Hub Media Group HMG",hubmediagroup.it,A,"Italy","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Hula Hoop Suisse",hula-hoop.ch,F,"Switzerland","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "HUNTER",hunterpr.com,A,"United States","North America","380","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,10,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Hustle",madebyhustle.com,B,"United Kingdom","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,none,,no,not found,no,no,no,2026-12-13
+"HW Agency",hwagency.co.uk,F,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Hyde and Seek Communications",hydeandseek.agency,B,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,4,no,none,,yes,not found,no,no,no,2026-12-13
+"Ice House Design",icehousedesign.co.uk,B,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "ICODA",icoda.io,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Icon Agency",iconagency.com.au,A,"Australia","Asia-Pacific","50 - 249","50 to 249 employees","Clutch",google,~all,6,no,quarantine,100,no,yes,no,no,yes,2026-12-13
+"Iconbetha",iconbetha.com,B,"Spain","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Iconic Influence",iconicinfluence.fr,D,"France","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "ICR",icrinc.com,A,"United States","North America","250 - 999","250 or more employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,~all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "ICS-digital",ics-digital.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",mimecast,~all,4,no,reject,,yes,yes,no,no,no,2026-12-13
 "Idea Grove",ideagrove.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",microsoft,-all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Idea Hall",ideahall.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,5,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "ifok",ifok.de,A,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,~all,4,no,reject,100,yes,yes,no,testing,yes,2026-12-13
 "Ignition Canvas",ignitioncanvas.com,B,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,~all,7,no,none,,no,yes,no,no,no,2026-12-13
+"Igniyte",igniyte.co.uk,B,"United Kingdom","United Kingdom and Ireland","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Ikon Digital Media",ikondigitalmedia.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,100,yes,yes,no,no,no,2026-12-13
+"Illyria Communication",illyria.ch,B,"Switzerland","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",other,?all,3,no,quarantine,,no,not found,no,no,no,2026-12-13
+"ILX",ilx.be,B,"Belgium","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Image Factory",image-factory.org,B,"Netherlands","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,7,no,reject,0,yes,not found,no,no,no,2026-12-13
+"ImisEst",imisest.com,A,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,reject,,yes,not found,no,no,no,2026-12-13
+"Immagina Communication",immaginacommunication.it,B,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,none,,yes,not found,no,no,no,2026-12-13
 "Impact PR & Communications",prwithimpact.com,D,"United States","North America","8","1 to 9 employees","O'Dwyer's PR firm rankings",barracuda,-all,10,no,missing,,no,not found,no,no,no,2026-12-13
 "Impression",impressiondigital.com,A,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",google,~all,3,no,reject,,yes,yes,yes,testing,yes,2026-12-13
 "Imre, LLC",imre.com,A,"United States","North America","169","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,~all,10,no,quarantine,100,yes,yes,no,no,no,2026-12-13
-"InBold",inbold.com,B,"Other (fewer than 10 in the index)","Rest of Europe","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,quarantine,2,yes,yes,no,no,no,2026-12-13
+"InBold",inbold.com,B,"Denmark","Rest of Europe","50 - 249","50 to 249 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,2,no,quarantine,2,yes,yes,no,no,no,2026-12-13
+"Industrie-Contact",industrie-contact.de,B,"Germany","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",self,-all,5,no,none,100,yes,yes,no,no,no,2026-12-13
 "INFINITE",infiniteglobal.com,B,"United States","North America","70","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Influactive",influactive.com,B,"France","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "InfoSol",infosol.com.mx,B,"Other (fewer than 10 in the index)","Latin America","10 - 49","10 to 49 employees","Clutch",self,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Inizio Evoke",inizioevoke.com,A,"United States","North America","1117","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,~all,9,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "INK Communications Co.",ink-co.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,8,no,none,,no,not found,no,no,no,2026-12-13
 "Innovative Advertising",innovativeadagency.com,D,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,,,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "InsideOut Public Relations",insideoutpr.com.au,B,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Inspire",aboutinspire.com,A,"United States","North America","20","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Instasamy",instasamy.com,A,"Italy","Rest of Europe","13","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Interdependence",interdependence.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",barracuda,~all,4,no,quarantine,,yes,yes,yes,no,no,2026-12-13
 "Interview Valet",interviewvalet.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "Invariant",invariantgr.com,A,"United States","North America","133","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "iOTA - A Creative Agency (iota.India)",iotainfotech.com,A,"Other (fewer than 10 in the index)","Asia-Pacific","50 - 249","50 to 249 employees","Clutch",other,~all,3,no,reject,,yes,not found,no,no,no,2026-12-13
+"Iteo",iteo.no,B,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,6,no,none,,no,yes,no,no,no,2026-12-13
+"itsHappening",itshappening.no,A,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "IW Group",iwgroup.agency,B,"United States","North America","64","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "J/PR",jpublicrelations.com,B,"United States","North America","140","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,~all,3,no,none,100,yes,yes,no,no,no,2026-12-13
 "Jackson Spalding",jacksonspalding.com,A,"United States","North America","136","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,~all,3,no,quarantine,,no,yes,no,no,no,2026-12-13
+"JAIA Global",jaiaglobal.com,B,"France","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "JamPrime",jamprime.com,C,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,12,yes,none,,no,yes,no,no,no,2026-12-13
+"JCP Nordic - OSLO",jcp.no,B,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,no,yes,no,no,no,2026-12-13
+"Jdanoff Maxime",jdanoff.net,B,"France","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,6,no,none,,no,not found,no,no,no,2026-12-13
 "Jelly Digital Marketing & PR",jellymarketing.com,A,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,9,no,quarantine,100,yes,yes,yes,no,no,2026-12-13
+"JIN, European PR Agency",jin.sc,B,"France","Rest of Europe","140","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,none,,yes,yes,no,no,no,2026-12-13
 "JOS",josephstudios.net,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,100,yes,yes,no,no,no,2026-12-13
 "JPA Health",jpa.com,B,"United States","North America","100","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",proofpoint,~all,5,no,none,,no,yes,no,no,no,2026-12-13
 "JPR Media Group",jprmediagroup.com,B,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",microsoft,~all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Julian Gregory PR",juliangregory.co.uk,B,"United Kingdom","United Kingdom and Ireland","2","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Junapr",junapr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "June Communications",junecom.ro,D,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "K2 Global Communications",k2-gc.com,B,"Other (fewer than 10 in the index)","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Karbo Communications",karbocom.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Karl James & Company Milwaukee PR + Marketing",karljames.com,F,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Kekst CNC",kekstcnc.com,B,"United States","North America","310","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,5,no,none,,no,yes,no,no,no,2026-12-13
+"Kellenfoel Advertising",kellenfol.com,A,"Spain","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Kemp og Kjaer",kempkjaer.dk,B,"Denmark","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Ketchum",ketchum.com,A,"United States","North America","2,800","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,7,no,reject,,yes,yes,no,no,no,2026-12-13
-"Klenk & Hoursch AG",klenkhoursch.de,B,"Germany","Rest of Europe","57","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,7,no,none,,yes,yes,no,no,no,2026-12-13
+"Key-One by Trovami",key-one.it,B,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,9,no,none,100,yes,yes,no,no,no,2026-12-13
+"KIND Co.",kind.community,B,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,90,yes,not found,no,no,no,2026-12-13
+"Kingfisher marketing",kingfishermarketing.be,B,"Belgium","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,none,100,yes,yes,no,no,no,2026-12-13
+"Klabats",klabats.nl,B,"Netherlands","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Klenk & Hoursch AG",klenkhoursch.de,B,"Germany","Rest of Europe","57","50 to 249 employees","PRovoke Media Global Top 300; Sortlist PR category (UK and Europe)",microsoft,-all,7,no,none,,yes,yes,no,no,no,2026-12-13
 "Kobayashi + Zeitguys",kobayashi.ca,B,"","Not listed","2 - 9","1 to 9 employees","Clutch",microsoft,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
-"Kreab Worldwide AB",kreab.com,A,"Other (fewer than 10 in the index)","Rest of Europe","445","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,9,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Kompas",kompas.dk,B,"Denmark","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,8,no,none,,no,not found,no,no,no,2026-12-13
+"Kontraste Agency GmbH",kontraste.agency,D,"Germany","Rest of Europe","14","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"KOOB Agentur fuer Public Relations GmbH",koob-pr.com,F,"Germany","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Koozai",koozai.com,A,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",barracuda,-all,8,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Kreab Worldwide AB",kreab.com,A,"Sweden","Rest of Europe","445","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,9,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Kreatory",kreatory.com,B,"Germany","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,4,no,none,100,yes,yes,no,no,no,2026-12-13
+"Kroma Studio Srl",kromastudio.it,B,"Italy","Rest of Europe","16","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,10,no,none,,yes,not found,no,no,no,2026-12-13
+"Kruger Media GmbH",kruger-media.de,B,"Germany","Rest of Europe","31","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,2,no,none,,no,yes,no,no,no,2026-12-13
+"Kudos Kommunikation",kudos.dk,D,"Denmark","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "Kyodo PR",kyodo-pr.co.jp,B,"Other (fewer than 10 in the index)","Asia-Pacific","","Size not listed","PRovoke Media Global Top 300",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
+"L'Agence WAM",agence-wam.fr,B,"France","Rest of Europe","47","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"La Creme French",lacremefrench.com,D,"France","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"La Suite and Co",lasuiteandco.com,D,"France","Rest of Europe","38","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,invalid,,no,yes,no,no,no,2026-12-13
+"Label PR",labelpr.com,B,"United Kingdom","United Kingdom and Ireland","9","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,?all,4,no,reject,,yes,yes,no,enforce,yes,2026-12-13
 "Labyrinth Brand Co",labyrinthbrandco.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "LaForce",laforce.nyc,B,"United States","North America","100","50 to 249 employees","PRovoke Media Global Top 300",barracuda,~all,7,no,reject,10,yes,yes,no,no,no,2026-12-13
 "Laika Communications GmbH",laika.berlin,B,"Germany","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
@@ -291,34 +507,71 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "Lawlor Media Group",lawlormediagroup.com,B,"United States","North America","5","1 to 9 employees","O'Dwyer's PR firm rankings",microsoft,~all,2,no,none,,yes,yes,no,no,yes,2026-12-13
 "LCWA",lcwa.com,A,"United States","North America","25","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "LDWW",ldww.co,A,"United States","North America","67","50 to 249 employees","PRovoke Media Global Top 300",google,~all,5,no,reject,100,yes,yes,no,no,no,2026-12-13
+"LEAD Agency",leadagency.dk,B,"Denmark","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Learnence.com",learnence.com,F,"Belgium","Rest of Europe","11","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Lee Andrews Group",leeandrewsgroup.com,A,"United States","North America","35","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,~all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
-"Lennox Public Relations",lennoxpr.se,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",microsoft,-all,3,no,none,100,yes,yes,no,no,no,2026-12-13
+"LeGrow.Studio",legrow.studio,C,"Belgium","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,?all,3,no,none,,no,yes,no,no,no,2026-12-13
+"lehof GmbH",lehof.de,D,"Germany","Rest of Europe","22","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
+"Lemon Brand Medien und Marketing",lemonbrand.de,B,"Germany","Rest of Europe","35","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Lennox Public Relations",lennoxpr.se,B,"Sweden","Rest of Europe","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,-all,3,no,none,100,yes,yes,no,no,no,2026-12-13
+"LF Channel S.L.",lfchannel.com,A,"Spain","Rest of Europe","17","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "LHLK",lhlk.de,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,9,no,none,,yes,yes,no,no,no,2026-12-13
+"Lighthouse",lighthouse.co.at,B,"Austria","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,8,no,none,,no,yes,no,no,no,2026-12-13
 "Links-Stream",links-stream.com,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",self,~all,6,no,none,,yes,yes,no,no,no,2026-12-13
-"LLYC",llyc.global,A,"Other (fewer than 10 in the index)","Rest of Europe","1,200","250 or more employees","PRovoke Media Global Top 300",google,-all,7,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Litur, Agencia De Publicidad",litur.com,D,"Spain","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,missing,,no,not found,no,no,no,2026-12-13
+"Live Impact Eventmarketing",live-impact.nl,B,"Netherlands","Rest of Europe","21","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"LLYC",llyc.global,A,"Spain","Rest of Europe","1,200","250 or more employees","PRovoke Media Global Top 300",google,-all,7,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"LOCALiQ",localiq.co.uk,A,"United Kingdom","United Kingdom and Ireland","60","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,-all,9,no,quarantine,100,yes,yes,no,enforce,yes,2026-12-13
+"Loebell Nordberg GmbH",loebellnordberg.com,D,"Austria","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,missing,,no,not found,no,no,no,2026-12-13
 "lotus823",lotus823.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,11,yes,quarantine,,yes,yes,no,no,no,2026-12-13
 "Lou Hammond Group",louhammond.com,A,"United States","North America","42","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"Loud and Clear",loud-and-clear.be,B,"Belgium","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
 "lowecom",lowecom.com,B,"","Not listed","7","1 to 9 employees","O'Dwyer's PR firm rankings",microsoft,-all,7,no,none,,no,not found,no,no,no,2026-12-13
+"LU and SY AGENCY",luandsyagency.com,C,"France","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",other,?all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Luminous PR",luminouspr.com,D,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,none,,no,yes,no,no,no,2026-12-13
+"Luna",luna.be,C,"Belgium","Rest of Europe","9","1 to 9 employees","Sortlist PR category (UK and Europe)",cisco,?all,2,no,none,,no,not found,no,no,no,2026-12-13
 "M Booth",mbooth.com,A,"United States","North America","300","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,6,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "M Booth Health",mboothhealth.com,B,"United States","North America","70","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,10,no,none,,yes,yes,no,no,no,2026-12-13
+"M.Ayer marketing and communication",m-ayer.ch,A,"Switzerland","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,6,no,reject,100,no,not found,no,no,no,2026-12-13
 "M&P Communications",m-p.ua,D,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "M3 Communications Group, Inc.",m3bg.com,D,"Other (fewer than 10 in the index)","Rest of Europe","50 - 249","50 to 249 employees","Clutch",self,-all,0,no,missing,,no,yes,no,no,no,2026-12-13
-"Mach Media Group, LLC.",machmediagroup.com,D,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Mach Media Group, LLC.",machmediagroup.com,D,"Belgium","Rest of Europe","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"MaComAgency",macomagency.com,F,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Madano Partnership",madano.com,A,"United Kingdom","United Kingdom and Ireland","49","10 to 49 employees","PRovoke Media Global Top 300",mimecast,-all,2,no,reject,,yes,yes,no,testing,yes,2026-12-13
+"Mag. Katharina Haeusler-Dworschak",beraterin.co.at,D,"Austria","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Magnolia Marketing Communications",magnoliamc.com,A,"Canada","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Mailander Srl",mailander.it,B,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"Maison Bold Agency",maisonboldagency.com,D,"United Arab Emirates","Middle East and Africa","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,none,,no,not found,no,no,no,2026-12-13
 "Make Honey Ltd",makehoney.com,D,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
-"Maneuvre",maneuvre.co,A,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
+"Manatis",manatis.es,A,"Spain","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Mandy Queen PR",mandyqueenpr.com,B,"United Kingdom","United Kingdom and Ireland","3","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Maneuvre",maneuvre.co,A,"Netherlands","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
+"Manifest Group",manifest.group,B,"United Kingdom","United Kingdom and Ireland","65","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Marathon Strategies",marathonstrategies.com,A,"United States","North America","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,5,no,quarantine,,no,yes,no,no,no,2026-12-13
-"Marilyn PR",marilynpr.co,D,"Other (fewer than 10 in the index)","Middle East and Africa","50 - 249","50 to 249 employees","Clutch",google,-all,4,no,missing,,no,not found,no,no,no,2026-12-13
+"Marilyn PR",marilynpr.co,D,"United Arab Emirates","Middle East and Africa","50 - 249","50 to 249 employees","Clutch",google,-all,4,no,missing,,no,not found,no,no,no,2026-12-13
 "Marino.",marinopr.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,~all,11,yes,quarantine,,no,yes,no,no,no,2026-12-13
+"MARKENZEICHEN",markenzeichen.de,B,"Germany","Rest of Europe","75","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,~all,9,no,none,,no,yes,no,no,no,2026-12-13
 "MarketAcross",marketacross.com,C,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",microsoft,~all,19,yes,none,100,no,yes,no,no,no,2026-12-13
 "Marketbridge",marketbridge.com,A,"United States","North America","250 - 999","250 or more employees","Clutch",microsoft,-all,7,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Marketing Kartell",marketingkartell.com,D,"Germany","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Marketing Maven Public Relations",marketingmaven.com,B,"United States","North America","10","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Marketing Network",marketingnetwork.ie,D,"Ireland","United Kingdom and Ireland","16","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,missing,,no,yes,no,no,no,2026-12-13
+"Marnia Marketing",marniamarketing.es,B,"Spain","Rest of Europe","29","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Marnix and Ally",marnixandally.com,B,"Belgium","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,none,,no,not found,no,no,no,2026-12-13
+"Mars Branding",marsbranding.com,A,"France","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,reject,,no,not found,no,no,no,2026-12-13
 "Martin Levy Public Relations",martinlevypr.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,10,no,missing,,no,not found,no,no,no,2026-12-13
+"Martina Mercer",martinamercer.com,B,"United Kingdom","United Kingdom and Ireland","1","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Martschin und Partner",martschin.com,F,"Austria","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,,,no,missing,,no,yes,no,no,no,2026-12-13
+"Mashup Communications GmbH",mashup-communications.de,B,"Germany","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",self,-all,7,no,none,,yes,not found,no,no,no,2026-12-13
 "Matter Communications",matternow.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,~all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"Maverick Communications International",maverick-intl.com,D,"Ireland","United Kingdom and Ireland","17","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Mazzini Lab Benefit",mazzinilab.it,B,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "MCS Health",mcspr.com,A,"United States","North America","27","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Media Impact",mediaimpact.ch,A,"Switzerland","Rest of Europe","2","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,6,no,reject,,no,not found,no,no,no,2026-12-13
 "Media Maison",mediamaison.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "Media Minefield",media-minefield.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Media Performance AS",mediaperformance.no,A,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"media4more GmbH",media4more.com,B,"Austria","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,7,no,none,,no,yes,no,no,no,2026-12-13
 "MediaCast",mediacast.com.au,A,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",microsoft,-all,3,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "MediaSource",mediasourcetv.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Mekky Media Relations",mekkymedia.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,-all,4,no,none,,no,not found,no,no,no,2026-12-13
@@ -326,85 +579,139 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "Method Communications",methodcommunications.com,A,"United States","North America","99","50 to 249 employees","PRovoke Media Global Top 300",google,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
 "Mevrex",mevrex.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",other,~all,9,no,missing,,no,yes,no,no,no,2026-12-13
 "MikeWorldWide",mww.com,A,"United States","North America","220","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
-"Milk & Honey PR - Certified B Corp",milkandhoneypr.com,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Milk & Honey PR - Certified B Corp",milkandhoneypr.com,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Millenio",millenio.ai,A,"United Kingdom","United Kingdom and Ireland","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Miller Ink",miller-ink.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,6,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Mind Meld PR Inc.",mindmeldpr.com,B,"Canada","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
-"Minty Digital",mintydigital.com,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,6,no,none,,no,yes,no,no,no,2026-12-13
+"MindChange GmbH",mindchange.info,B,"Germany","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,100,no,yes,no,no,no,2026-12-13
+"Minty Digital",mintydigital.com,B,"Spain","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Mission North",missionnorth.com,A,"United States","North America","79","50 to 249 employees","PRovoke Media Global Top 300",google,~all,3,no,reject,100,yes,yes,no,testing,yes,2026-12-13
+"MK zehndreissig GmbH",zehndreissig.com,F,"Austria","Rest of Europe","14","10 to 49 employees","Sortlist PR category (UK and Europe)",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"MMBSY",mmbsy.com,A,"Belgium","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,2,no,quarantine,,no,not found,no,no,no,2026-12-13
 "MMGY",mmgyglobal.com,A,"United States","North America","59","50 to 249 employees","PRovoke Media Global Top 300",microsoft,~all,9,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Mode",mymode3d.com,F,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Modocon",modocon.com.br,B,"Other (fewer than 10 in the index)","Latin America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"MOMA Marketing Creativo",admoma.es,D,"Spain","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Moore, Inc.",themooreagency.com,A,"United States","North America","52","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,-all,3,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "More Agency",more.lt,B,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",self,~all,9,no,none,,yes,not found,no,no,no,2026-12-13
 "Morshed Group",morshed-bdc.com,B,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",other,~all,9,no,none,,no,yes,no,no,no,2026-12-13
+"Mot Compte Double",motcomptedouble.fr,B,"France","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Motion Agency",themotionagency.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
-"Movchan Agency",movchan.agency,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Movchan Agency",movchan.agency,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "Mower",mower.com,A,"United States","North America","27","10 to 49 employees","PRovoke Media Global Top 300",microsoft,~all,3,no,quarantine,,no,yes,no,testing,no,2026-12-13
 "MP+F",mpf.com,A,"United States","North America","75","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "MSL",mslgroup.com,B,"United States","North America","2,300","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,9,no,none,,yes,yes,no,no,no,2026-12-13
+"Nard",nard.no,B,"Norway","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "National",national.ca,A,"Canada","North America","","Size not listed","PRovoke Media Global Top 300",mimecast,-all,2,no,reject,,yes,yes,no,testing,yes,2026-12-13
+"Native Nation",nativenation.eu,B,"Belgium","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Navos",navos.eu,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
+"NDV Comunicazione",ndvcomunicazione.it,B,"Italy","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Neff",neffknows.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",other,-all,1,no,reject,,no,yes,no,no,no,2026-12-13
 "Neon Black",neon.black,D,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "NetReputation",netreputation.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,6,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Neumann Paige Inc",neumannpaige.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,,,no,none,10,yes,yes,no,no,no,2026-12-13
+"Nevermynd",nevermynd.se,D,"Sweden","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "NewReputation",newreputation.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,8,no,reject,,yes,yes,no,no,no,2026-12-13
 "News Generation, Inc",newsgeneration.com,D,"","Not listed","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "Newsfront Communications agency",newsfront.com.ua,D,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",self,-all,0,no,missing,,no,not found,no,no,no,2026-12-13
 "Newsroom PR",newsroompr.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Nexuro SRL",nexuro-digital.com,B,"Belgium","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,none,,no,yes,no,no,no,2026-12-13
+"NFBrands.X",nfbrands.xyz,D,"Austria","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Noise PR",noisepr.com,F,"Denmark","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",other,,,no,missing,,no,not found,no,no,no,2026-12-13
+"NONAME Agency SA",noname.agency,A,"Switzerland","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,6,no,reject,100,no,not found,no,no,no,2026-12-13
+"Nonante Cinq",nonantecinq.com,A,"Belgium","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Nord Reputation",nordreputation.com,D,"Sweden","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,,,no,none,,no,yes,no,no,no,2026-12-13
+"Nordic Event A/S",nordicevent.dk,B,"Denmark","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Norwegian Promotion Group AS",npg.no,B,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,12,yes,reject,,yes,yes,no,no,no,2026-12-13
+"novi.digital",novi.digital,A,"United Kingdom","United Kingdom and Ireland","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,3,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Now Listen PR",nowlistenpr.com,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,7,no,none,,no,yes,no,no,no,2026-12-13
 "Now or Never",noworneverinsights.com,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "Nuffer, Smith, Tucker",nstpr.com,A,"United States","North America","26","10 to 49 employees","PRovoke Media Global Top 300",microsoft,-all,1,no,reject,100,no,yes,no,no,no,2026-12-13
-"nxt agency",nxt.agency,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,9,no,none,,no,yes,no,no,no,2026-12-13
+"nvii-media GmbH",nvii-media.com,D,"Germany","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,6,no,missing,,no,not found,no,no,no,2026-12-13
+"nxt agency",nxt.agency,B,"Netherlands","Rest of Europe","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,9,no,none,,no,yes,no,no,no,2026-12-13
 "NYMO & Co.",nymo.co,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,10,no,quarantine,90,yes,yes,no,no,no,2026-12-13
 "O'Malley Hansen Communications",omalleyhansen.com,D,"United States","North America","12","10 to 49 employees","O'Dwyer's PR firm rankings",barracuda,-all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "O&G PR",oandgpr.com,B,"United States","North America","16","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,2,no,quarantine,100,no,yes,no,no,no,2026-12-13
 "OBA PR",bacontent.com,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "Obviouslee",obviouslee.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,none,,no,yes,no,no,no,2026-12-13
+"Off The Beaten Track Communications",otbtcomms.com,B,"Germany","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"OFG",ofg.it,A,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,reject,,yes,yes,no,no,no,2026-12-13
+"OggaDoon PR and Digital Marketing",oggadoon.co.uk,D,"United Kingdom","United Kingdom and Ireland","3","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Ogilvy PR",ogilvy.com,A,"United States","North America","2,350","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
+"Oli-via-net",oli-via-net.fr,B,"France","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "ON Public Relations (ON PR)",onpublicrelations.com,F,"United States","North America","4","1 to 9 employees","O'Dwyer's PR firm rankings",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "onebite Ltd",onebite.co.uk,C,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,11,yes,none,,yes,yes,no,no,no,2026-12-13
+"Online Digital X GmbH und Co.KG",online-digitalx.de,B,"Germany","Rest of Europe","11","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,none,,yes,not found,no,no,no,2026-12-13
+"Online Performance Agency",onlineperformance.agency,B,"Netherlands","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,7,no,none,,no,not found,no,no,no,2026-12-13
+"Open2Europe",open2europe.com,B,"France","Rest of Europe","70","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
 "Orangefiery",orangefiery.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,reject,,yes,yes,no,no,no,2026-12-13
+"Orbial",orbial.fr,D,"France","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,yes,no,no,no,2026-12-13
+"ORBIS Production",orbispro.it,B,"Italy","Rest of Europe","73","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,9,no,none,100,yes,yes,no,no,no,2026-12-13
 "Orchestra",orchestraco.com,A,"United States","North America","731","250 or more employees","O'Dwyer's PR firm rankings",google,~all,5,no,reject,,yes,yes,no,no,no,2026-12-13
+"OTO Agency",oto.agency,C,"Italy","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,?all,7,no,none,100,yes,yes,no,no,no,2026-12-13
+"OTReniX",otrenix.com,C,"United Kingdom","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,11,yes,none,,yes,yes,no,no,no,2026-12-13
 "Otter PR",otterpr.com,A,"United States","North America","45","10 to 49 employees","O'Dwyer's PR firm rankings",google,-all,1,no,reject,100,yes,yes,yes,no,no,2026-12-13
 "Otter Public Relations",otterpublicrelations.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; PRovoke Media Global Top 300",google,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Outset PR",outsetpr.io,F,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"OXYGEN",oxygen-rp.fr,D,"France","Rest of Europe","100","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "Padilla",padillaco.com,A,"United States","North America","180","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,-all,3,no,reject,,yes,yes,no,testing,yes,2026-12-13
+"Pagefield Communications",pagefield.co.uk,B,"United Kingdom","United Kingdom and Ireland","45","10 to 49 employees","Sortlist PR category (UK and Europe)",barracuda,-all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"Paladin Marketing",paladinmarketing.co.uk,B,"United Kingdom","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "Palm",palm-pr.com,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "PAN",pancomm.com,B,"United States","North America","182","50 to 249 employees","PRovoke Media Global Top 300",mimecast,~all,4,no,none,,yes,not found,no,no,no,2026-12-13
 "PAN",pancommunications.com,D,"United States","North America","175","50 to 249 employees","O'Dwyer's PR firm rankings",self,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
+"Pangolin",pangolinpr.com,B,"United Kingdom","United Kingdom and Ireland","22","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "PasciVite",pascivite.com,F,"United States","North America","10 - 49","10 to 49 employees","Clutch",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Patch Marketing",patch.marketing,A,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,1,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Payper",payper.co,A,"Other (fewer than 10 in the index)","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,reject,,no,yes,no,no,no,2026-12-13
 "PB3C",pb3c.com,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,9,no,none,,no,yes,no,no,no,2026-12-13
+"Pelham Communications",pelhamcommunications.com,A,"United Kingdom","United Kingdom and Ireland","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
 "Penn Quarter Partners",pennquarterpartners.com,B,"United States","North America","70","50 to 249 employees","PRovoke Media Global Top 300",proofpoint,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Penta Group",pentagroup.co,A,"United States","North America","350","250 or more employees","PRovoke Media Global Top 300",google,~all,9,no,reject,100,yes,yes,no,no,no,2026-12-13
+"PER Connect GmbH",per-group.com,B,"Germany","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,10,no,quarantine,95,yes,yes,no,no,no,2026-12-13
+"PER Group",per-agency.com,B,"Germany","Rest of Europe","150","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,~all,7,no,quarantine,95,yes,yes,no,no,no,2026-12-13
 "Percepto",percepto-digital.com,A,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Perfect PR",perfect-pr.com.ua,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,7,no,none,,no,yes,no,no,no,2026-12-13
+"Perfecto Anfitrion, eventos",perfectoanfitrion.es,A,"Spain","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,9,no,quarantine,,no,not found,no,no,no,2026-12-13
 "Perry Communications Group, Inc.",perrycom.com,D,"United States","North America","11","10 to 49 employees","O'Dwyer's PR firm rankings",other,~all,10,no,missing,,no,yes,no,no,no,2026-12-13
 "Phase 3 Marketing and Communications",phase3mc.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,3,no,quarantine,,no,yes,no,no,no,2026-12-13
 "PIABO Communication",piabo.net,A,"Germany","Rest of Europe","89","50 to 249 employees","PRovoke Media Global Top 300",google,~all,4,no,quarantine,,no,yes,no,no,no,2026-12-13
 "PICXM",picxm.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Pierpont Communications",piercom.com,C,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,~all,13,yes,none,,no,not found,no,no,no,2026-12-13
 "Pietryla PR & Marketing",pietrylapr.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Pilkington Communications",pilkington-comms.co.uk,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
 "Pinkston",pinkston.co,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,-all,3,no,none,,yes,yes,no,no,no,2026-12-13
+"PinkWoerds",pinkwoerds.at,D,"Austria","Rest of Europe","3","1 to 9 employees","Sortlist PR category (UK and Europe)",self,,,no,none,,yes,yes,no,no,no,2026-12-13
+"Planit Scotland",planitscotland.com,A,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "PLMR Ltd",plmr.co.uk,A,"United Kingdom","United Kingdom and Ireland","82","50 to 249 employees","PRovoke Media Global Top 300",microsoft,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Ploomia",ploomia.com,B,"Italy","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Plus4 Public Relations",plus4pr.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Point Taken Communications",pointtakenpr.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Pointman News Creation",pointmannc.com,A,"Canada","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
-"Pomilio Blumm",pomilioblumm.it,F,"Other (fewer than 10 in the index)","Rest of Europe","288","250 or more employees","PRovoke Media Global Top 300",self,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Pomilio Blumm",pomilioblumm.it,F,"Italy","Rest of Europe","288","250 or more employees","PRovoke Media Global Top 300",self,,,no,missing,,no,not found,no,no,no,2026-12-13
 "POMOROI",pomoroi.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,-all,3,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Porter Novelli",porternovelli.com,A,"United States","North America","620","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,2,no,reject,,yes,yes,no,no,no,2026-12-13
 "Portland",portland-communications.com,A,"United Kingdom","United Kingdom and Ireland","130","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,8,no,reject,,yes,yes,no,no,no,2026-12-13
 "PPP",peoplepeoplepeople.group,D,"","Not listed","250 - 999","250 or more employees","Clutch",google,-all,2,no,missing,,no,not found,no,no,no,2026-12-13
+"PR Agency One",pragencyone.co.uk,A,"United Kingdom","United Kingdom and Ireland","27","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,quarantine,,yes,not found,no,no,no,2026-12-13
+"PR-operatorene",pr-o.no,B,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Prain Global",prain.com,B,"Other (fewer than 10 in the index)","Asia-Pacific","329","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,4,no,none,,yes,yes,no,no,no,2026-12-13
 "PRAP Japan, Inc.",prap.co.jp,C,"Other (fewer than 10 in the index)","Asia-Pacific","381","250 or more employees","PRovoke Media Global Top 300",google,~all,11,yes,none,,yes,yes,no,no,no,2026-12-13
 "PRAXIS",praxispr.ca,A,"Canada","North America","10 - 49","10 to 49 employees","Clutch",proofpoint,-all,2,no,reject,,yes,yes,yes,enforce,yes,2026-12-13
 "Praytell",praytellagency.com,B,"United States","North America","160","50 to 249 employees","PRovoke Media Global Top 300",google,~all,1,no,quarantine,10,no,yes,no,no,no,2026-12-13
+"PRD",prdagency.com,A,"Denmark","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,4,no,reject,100,yes,yes,no,no,no,2026-12-13
 "Precision Stragtegies",precisionstrategies.com,A,"United States","North America","","Size not listed","PRovoke Media Global Top 300",google,~all,7,no,reject,,yes,yes,no,no,no,2026-12-13
+"PREM Management",premmanagement.co.uk,D,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Premier",premiercomms.com,B,"United Kingdom","United Kingdom and Ireland","171","50 to 249 employees","PRovoke Media Global Top 300",mimecast,~all,3,no,none,,yes,not found,no,no,no,2026-12-13
-"Preview Public Relations",previewitalia.com,B,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
-"PRGoeroes",prgoeroes.nl,B,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",microsoft,~all,9,no,none,,no,yes,no,no,no,2026-12-13
-"PRHub.ae",prhub.ae,F,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
-"PRLab",prlab.co,A,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
-"Prohibition PR",prohibitionpr.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Press'n'Relations GmbH",press-n-relations.com,B,"Germany","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,7,no,none,,yes,not found,no,no,no,2026-12-13
+"Presskontakterna",presskontakterna.com,D,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"PRESSURE",pr-essure.com,B,"Netherlands","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,8,no,none,,no,yes,no,no,no,2026-12-13
+"Preview Public Relations",previewitalia.com,B,"Italy","Rest of Europe","2 - 9","1 to 9 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
+"PRGoeroes",prgoeroes.nl,B,"Netherlands","Rest of Europe","2 - 9","1 to 9 employees","Clutch",microsoft,~all,9,no,none,,no,yes,no,no,no,2026-12-13
+"PRHub.ae",prhub.ae,F,"United Arab Emirates","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"PRINZIP E GmbH",prinzip-e.de,A,"Germany","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,,no,not found,no,no,no,2026-12-13
+"PRLab",prlab.co,A,"Netherlands","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Prohibition PR",prohibitionpr.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",microsoft,-all,9,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Proleo.io",proleo.io,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,10,no,none,100,yes,yes,no,no,no,2026-12-13
 "Proof Strategies Inc.",getproof.com,A,"Canada","North America","118","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Propllr",propllr.com,B,"United States","North America","7","1 to 9 employees","O'Dwyer's PR firm rankings",google,~all,7,no,none,,no,yes,no,no,no,2026-12-13
@@ -414,9 +721,16 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "PSC",princetonsc.com,D,"United States","North America","19","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,3,no,missing,,no,yes,no,no,no,2026-12-13
 "Public Communications Inc.",pcipr.com,D,"United States","North America","30","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,-all,3,no,missing,,no,yes,no,no,no,2026-12-13
 "Publicity For Good",publicityforgood.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Publik. Agentur fuer Kommunikation GmbH",agentur-publik.de,B,"Germany","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "Pugh & Tiller",pughandtiller.com,F,"United States","North America","10","10 to 49 employees","O'Dwyer's PR firm rankings",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "Punch PR",punch-pr.com,F,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"PUNKT",punkt-pr.de,A,"Germany","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,reject,,yes,yes,no,no,no,2026-12-13
 "Purple PR",purplepr.com,B,"United Kingdom","United Kingdom and Ireland","104","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Purple Riot",purpleriot.co.uk,D,"United Kingdom","United Kingdom and Ireland","8","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Putz und Stingl GmbH",putzstingl.at,B,"Austria","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,7,no,none,,no,yes,no,no,no,2026-12-13
+"Qreativa",qreativa.com,B,"Italy","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,none,100,yes,yes,no,no,no,2026-12-13
+"Quatrieme Jour",quatriemejour.fr,F,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Quercus Communications",quercuspr.com,B,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Quillin Advertising, Public Relations & Social Media",quillinlv.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,3,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "Quinn Thomas",quinnthomas.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Quoleady",quoleady.com,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,none,,no,yes,no,no,no,2026-12-13
@@ -427,20 +741,33 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "Rankin PR",rankinpr.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Rasky Partners, Inc.",rasky.com,A,"United States","North America","30","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "rbb Communications",rbbcommunications.com,B,"United States","North America","78","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,-all,10,no,quarantine,50,yes,yes,no,no,no,2026-12-13
+"RCA PR",rcapr.be,A,"Belgium","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Re:signal",resignal.com,B,"United Kingdom","United Kingdom and Ireland","30","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,4,no,none,,no,not found,no,no,no,2026-12-13
+"Reach Finland Ltd",reachfinland.fi,D,"Finland","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
+"Reach PR",reachpr.dk,A,"Denmark","Rest of Europe","2","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Ready or Not PR",areyoureadyornot.com,D,"Canada","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
+"Ready Steady Go SEO",readysteadygoseo.co.uk,B,"United Kingdom","United Kingdom and Ireland","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,none,100,yes,yes,no,no,no,2026-12-13
 "Real Chemistry",realchemistry.com,A,"United States","North America","2,000","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",mimecast,~all,5,no,reject,,yes,not found,no,no,yes,2026-12-13
 "Reconnect PR",reconnectpr.com,B,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,9,no,none,,yes,yes,no,no,no,2026-12-13
 "Red Banyan",redbanyan.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,-all,3,no,none,,no,yes,no,no,no,2026-12-13
+"Red Chilli",redchillidesign.co.uk,B,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Red Cup Agency",redcupagency.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",other,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "Red Fan Communications",redfancommunications.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "Red Thread PR",redthreadpr.com,B,"United States","North America","20","10 to 49 employees","O'Dwyer's PR firm rankings",barracuda,-all,5,no,none,,no,yes,no,no,no,2026-12-13
+"Redland",redland.fi,D,"Finland","Rest of Europe","264","250 or more employees","Sortlist PR category (UK and Europe)",other,~all,5,no,missing,,no,not found,no,no,no,2026-12-13
+"Redmint Communications",redmintcomms.co.uk,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Redshot",redshot.fr,D,"France","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,missing,,no,not found,no,no,no,2026-12-13
 "Regan Communications Group",regancomm.com,B,"United States","North America","74","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,~all,6,no,none,,yes,yes,no,no,no,2026-12-13
+"REHBRAND",rehbrand.com,B,"Germany","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,no,not found,no,no,no,2026-12-13
 "Reilly Connect",reillyconnect.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,quarantine,,yes,not found,no,no,no,2026-12-13
+"Reimar Event Design",reimareventdesign.dk,B,"Denmark","Rest of Europe","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "RENEWPR, LLC",renewpr.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Repliq",gorepliq.com,A,"Switzerland","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,reject,,no,yes,no,no,no,2026-12-13
 "Reporter Outreach",reporteroutreach.com,C,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Reptick",reptick.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",other,~all,9,no,none,100,no,yes,no,no,no,2026-12-13
+"Republic of Communications",republic.fi,B,"Finland","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "Reputation Defense Network",reputationdefensenetwork.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
-"Reputation House",reputation.house,A,"Other (fewer than 10 in the index)","Middle East and Africa","50 - 249","50 to 249 employees","Clutch",google,~all,7,no,reject,,no,not found,no,no,no,2026-12-13
+"Reputation House",reputation.house,A,"United Arab Emirates","Middle East and Africa","50 - 249","50 to 249 employees","Clutch",google,~all,7,no,reject,,no,not found,no,no,no,2026-12-13
 "Reputation Management Consultants",reputationmanagementconsultants.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",barracuda,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Reputation Pros",reputationpros.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,quarantine,50,no,yes,no,no,no,2026-12-13
 "Reputation Rhino",reputationrhino.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
@@ -450,33 +777,52 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "Resonance",resonancecrowd.com,C,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,~all,11,yes,none,,no,not found,no,no,no,2026-12-13
 "RH Strategic",rhstrategic.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Rhino Reviews",rhino-reviews.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,5,no,none,,no,yes,no,no,no,2026-12-13
+"RIBBON - Agence RP Paris",agence-ribbon.com,D,"France","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Rico Studio",ricostudios.ch,A,"Switzerland","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,reject,100,no,not found,no,no,no,2026-12-13
+"Ridder Marketing",ridder.marketing,D,"Belgium","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,,,no,none,,yes,not found,no,no,no,2026-12-13
+"Rishico-Ventures",rishico-ventures.com,B,"Netherlands","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,none,,no,not found,no,no,no,2026-12-13
+"Rivmedia Web Services",rivmedia.co.uk,B,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,none,20,yes,yes,no,no,no,2026-12-13
 "RLM PR",rlmpr.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",other,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"RNN Communications",rnncommunications.com,B,"United Kingdom","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Ro (formerly Remarkable Ones)",ro.team,B,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",google,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Robin Wood and Co",robinwoodandco.com,D,"France","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Rocket Marketing",rocketmarketing.nl,B,"Netherlands","Rest of Europe","21","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Rocket Science Communications",rocketscience.com.pl,B,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",self,~all,6,no,quarantine,10,yes,not found,no,no,no,2026-12-13
 "Rokk Soutions",rokksolutions.com,B,"United States","North America","","Size not listed","PRovoke Media Global Top 300",other,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "Rosen Group",rosengrouppr.com,B,"United States","North America","15","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Rosica Communications",rosica.com,B,"United States","North America","12","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,quarantine,90,no,yes,no,no,no,2026-12-13
-"Rud Pederson",rudpedersen.com,A,"Other (fewer than 10 in the index)","Rest of Europe","550","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,8,no,reject,,yes,yes,no,no,no,2026-12-13
+"Rossen and Company",rossen.com,D,"Denmark","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Rostra Kommunikation",rostrapr.com,A,"Denmark","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,reject,,yes,yes,no,no,no,2026-12-13
+"Royal Flush Marketing",royalflushmarketing.co.uk,B,"United Kingdom","United Kingdom and Ireland","11","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Rud Pederson",rudpedersen.com,A,"Sweden","Rest of Europe","550","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,8,no,reject,,yes,yes,no,no,no,2026-12-13
 "Ruder Finn Inc.",ruderfinn.com,A,"United States","North America","1350","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,4,no,reject,,yes,yes,no,no,no,2026-12-13
 "Runway Influence",runwayinfluence.com,A,"","Not listed","50 - 249","50 to 249 employees","Clutch",google,~all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"S/O/G GmbH",s-o-g.com,A,"Germany","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,quarantine,,no,not found,no,no,no,2026-12-13
 "S&G Content Marketing",stuntandgimmicks.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "S99 PR",s99pr.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "Sachs Media",sachsmedia.com,A,"United States","North America","40","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,~all,7,no,reject,,yes,yes,no,no,no,2026-12-13
+"Saikai",saikai.io,D,"Ireland","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,missing,,no,not found,no,no,no,2026-12-13
 "Salient PR",salientpr.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Salo Kommunikasjon",salokommunikasjon.no,A,"Norway","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,reject,,no,not found,no,no,no,2026-12-13
 "Sam Brown LLC",sambrown.com,A,"United States","North America","35","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,quarantine,,no,yes,no,no,no,2026-12-13
+"San Francisco Agency Helsinki",sanfrancisco.fi,B,"Finland","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,none,100,yes,yes,no,no,no,2026-12-13
 "Sandlot + Co.",sandlot.co,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Sandpiper",sandpipercomms.com,B,"Other (fewer than 10 in the index)","Asia-Pacific","111","50 to 249 employees","PRovoke Media Global Top 300",microsoft,~all,7,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Scenario Communications",scenariopr.com,B,"United States","North America","25","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,7,no,none,,yes,yes,no,no,no,2026-12-13
+"Schach zu Dritt Gesellschaft fuer Kommunikation mbH",schachzudritt.de,C,"Germany","Rest of Europe","19","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,100,yes,not found,no,no,no,2026-12-13
 "Schwartz Public Relations GmbH",schwartzpr.de,A,"Germany","Rest of Europe","35","10 to 49 employees","PRovoke Media Global Top 300",other,-all,5,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Scott Circle Communications",scottcircle.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,3,no,missing,,no,yes,no,no,no,2026-12-13
 "Scratch Marketing + Media",scratchmm.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
-"SEC Newgate",secnewgate.com,B,"Other (fewer than 10 in the index)","Rest of Europe","1,388","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
-"Seeders",seeders.com,A,"Other (fewer than 10 in the index)","Rest of Europe","50 - 249","50 to 249 employees","Clutch",google,-all,7,no,reject,,yes,yes,no,no,no,2026-12-13
+"SEC Newgate",secnewgate.com,B,"Italy","Rest of Europe","1,388","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Secret Key Web Agency",secretkey.it,B,"Italy","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,none,,no,not found,no,no,no,2026-12-13
+"Seeders",seeders.com,A,"Netherlands","Rest of Europe","50 - 249","50 to 249 employees","Clutch",google,-all,7,no,reject,,yes,yes,no,no,no,2026-12-13
 "Seesame",seesame.com,B,"Other (fewer than 10 in the index)","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Segal Communications",segalcommunications.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Segmenta Communications",segmenta.de,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,3,no,none,,no,yes,no,no,no,2026-12-13
-"SEK",sek.fi,A,"Other (fewer than 10 in the index)","Rest of Europe","115","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
+"SEK",sek.fi,A,"Finland","Rest of Europe","115","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
+"SEMBOX GmbH",sembox.ch,D,"Switzerland","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",self,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "SEO Image",seoimage.com,A,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,7,no,reject,,yes,yes,no,no,no,2026-12-13
+"SEOsense.dk",seosense.dk,B,"Denmark","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",self,~all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Sequel PR",sequelpr.com,D,"Australia","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",microsoft,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "Serna Group",sernagrp.com,B,"Other (fewer than 10 in the index)","Latin America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,25,yes,yes,no,no,no,2026-12-13
 "ShapeWin Co., Ltd",shapewin.co.jp,A,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,~all,5,no,quarantine,,no,yes,no,no,no,2026-12-13
@@ -486,48 +832,80 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "Shift-ology Communication",shift-ology.com,B,"United States","North America","7","1 to 9 employees","O'Dwyer's PR firm rankings",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Si14 Global Communications",si14global.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Siege Media",siegemedia.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,7,no,none,50,yes,yes,no,no,no,2026-12-13
+"Simon and Co",simon-and-co.com,A,"Switzerland","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,reject,100,no,not found,no,no,no,2026-12-13
 "Singer Associates Public Relations",singersf.com,B,"United States","North America","17","10 to 49 employees","O'Dwyer's PR firm rankings",barracuda,-all,5,no,none,,no,not found,no,no,no,2026-12-13
+"sismica",sismicacreativa.com,B,"Spain","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Sixeleven",sixeleven.it,B,"Italy","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,5,no,none,,yes,not found,no,no,no,2026-12-13
+"Sixrooms",sixrooms.de,B,"Germany","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,none,100,yes,yes,no,no,no,2026-12-13
 "SKDK",skdk.com,F,"United States","North America","","Size not listed","PRovoke Media Global Top 300",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Sketch Agency",sketchagency.be,D,"Belgium","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,missing,,no,yes,no,no,no,2026-12-13
 "SKYLINE PR GROUP",skylinepublicrelations.com,D,"Other (fewer than 10 in the index)","Middle East and Africa","50 - 249","50 to 249 employees","Clutch",other,~all,6,no,missing,,no,yes,no,no,no,2026-12-13
-"SlicedBrand",slicedbrand.com,F,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,,,no,missing,,no,yes,no,no,no,2026-12-13
+"SkyRocketMonster",skyrocketmonster.com,B,"Italy","Rest of Europe","45","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,no,yes,no,no,no,2026-12-13
+"SlicedBrand",slicedbrand.com,F,"Switzerland","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,,,no,missing,,no,yes,no,no,no,2026-12-13
 "Slide Nine Agency",slidenine.com,A,"United States","North America","18","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,1,no,quarantine,,yes,yes,no,enforce,yes,2026-12-13
 "SmartFinds Marketing",smartfindsmarketing.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,2,no,quarantine,100,yes,yes,yes,no,no,2026-12-13
-"Soar PR",soar-pr.com,C,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,~all,5,no,none,,yes,not found,no,no,no,2026-12-13
+"Smartitaly",smartitaly.it,B,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,5,no,none,,yes,not found,no,no,no,2026-12-13
+"smartMILE and Co.",smartmile.ch,B,"Switzerland","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,6,no,none,,yes,yes,no,no,no,2026-12-13
+"Smith Communicatie BV",smith-communicatie.nl,B,"Netherlands","Rest of Europe","9","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,10,no,none,,no,not found,no,no,no,2026-12-13
+"Smoking Gun",smokinggun.agency,B,"United Kingdom","United Kingdom and Ireland","23","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
+"SMPR Simply Marcomms Ltd",simplymarcomms.co.uk,A,"United Kingdom","United Kingdom and Ireland","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,reject,,no,yes,no,no,no,2026-12-13
+"Soar PR",soar-pr.com,C,"United Arab Emirates","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,~all,5,no,none,,yes,not found,no,no,no,2026-12-13
+"Social Playground",socialplayground.io,B,"France","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Society22 PR",society22pr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,100,yes,yes,no,no,no,2026-12-13
-"Solvid",solvid.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
-"Sophie Candau Communication",sophiecandaucommunication.fr,B,"Other (fewer than 10 in the index)","Rest of Europe","2 - 9","1 to 9 employees","Clutch",google,~all,3,no,none,100,yes,not found,no,no,no,2026-12-13
+"Solvid",solvid.co.uk,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Sophie Candau Communication",sophiecandaucommunication.fr,B,"France","Rest of Europe","2 - 9","1 to 9 employees","Clutch; Sortlist PR category (UK and Europe)",google,~all,3,no,none,100,yes,not found,no,no,no,2026-12-13
 "SourceCode Communications",sourcecodecommunications.com,D,"United States","North America","46","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Soy Social",yosoysocial.es,D,"Spain","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,9,no,missing,,no,yes,no,no,no,2026-12-13
+"SpaltPR",spaltpr.com,A,"Finland","Rest of Europe","43","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,5,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Spark SEO",sparkseo.net,B,"United Kingdom","United Kingdom and Ireland","6","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,,yes,yes,no,no,no,2026-12-13
 "Spectrum Science",spectrumscience.com,A,"United States","North America","313","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,10,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Speed Communications",speedcommunications.com,A,"United Kingdom","United Kingdom and Ireland","32","10 to 49 employees","PRovoke Media Global Top 300",microsoft,-all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Spiegel Institut Communication GmbH und Co. KG",spiegel-institut-communication.de,B,"Germany","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,none,,no,not found,no,no,no,2026-12-13
 "Spitz PR",spitzpr.com,B,"Canada","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,none,100,yes,yes,no,no,no,2026-12-13
 "SPM Communications",spmcommunications.com,B,"United States","North America","18","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,-all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Spotty Media",spotty.media,B,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,none,,yes,yes,no,no,no,2026-12-13
+"Spreadfilms",spreadfilms.de,B,"Germany","Rest of Europe","50","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,quarantine,90,yes,yes,no,no,no,2026-12-13
 "Spreckley Partners",spreckley.co.uk,C,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,~all,18,yes,none,,no,yes,no,no,no,2026-12-13
+"Springboard Communications",springboardcommunications.ie,B,"Ireland","United Kingdom and Ireland","12","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,8,no,none,100,yes,yes,no,no,no,2026-12-13
 "Square in the Air",squareintheair.com,A,"United Kingdom","United Kingdom and Ireland","59","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Square Marketing",squaremarketing.it,B,"Italy","Rest of Europe","35","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,5,no,none,,no,yes,no,no,no,2026-12-13
 "Stan Ventures",stanventures.com,B,"United Kingdom","United Kingdom and Ireland","50 - 249","50 to 249 employees","Clutch",google,~all,6,no,quarantine,10,yes,yes,no,no,no,2026-12-13
 "Standing Partnership",standingpartnership.com,B,"United States","North America","30","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,7,no,none,100,yes,not found,no,no,no,2026-12-13
 "Stanton",stantonprm.com,A,"United States","North America","22","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,9,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Stanton Communications, Inc.",stantoncomm.com,B,"United States","North America","15","10 to 49 employees","O'Dwyer's PR firm rankings",barracuda,~all,4,no,none,,no,yes,no,no,no,2026-12-13
+"Start It Up Lyon",agencestartitup.fr,A,"France","Rest of Europe","16","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Startr Co.",startrco.com,D,"United States","North America","","Size not listed","O'Dwyer's PR firm rankings",mimecast,~all,18,yes,missing,,no,not found,no,no,no,2026-12-13
+"Stefan Dacey",stefandacey.com,D,"Switzerland","Rest of Europe","5","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"StoriesOut",storiesout.com,C,"France","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,none,,yes,yes,no,no,no,2026-12-13
+"Storm Communications AS",stormcom.no,A,"Norway","Rest of Europe","13","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,,no,yes,no,no,no,2026-12-13
 "Storyline",thestorylinecompany.com,B,"United States","North America","4","1 to 9 employees","O'Dwyer's PR firm rankings",google,~all,10,no,none,,no,yes,no,no,no,2026-12-13
 "Strategic Objectives",strategicobjectives.com,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",barracuda,-all,1,no,none,100,no,yes,no,no,no,2026-12-13
 "Stratosphere",stratosphere.io,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,reject,100,yes,yes,yes,no,no,2026-12-13
 "Stribe",stribeinc.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Studio Castelli",studiocastelliadv.it,D,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,2,no,missing,,no,yes,no,no,no,2026-12-13
 "stuntmanpr",stuntmanpr.com,D,"","Not listed","6","1 to 9 employees","O'Dwyer's PR firm rankings",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Styleheads",styleheads.de,B,"Germany","Rest of Europe","","Size not listed","PRovoke Media Global Top 300",other,-all,6,no,none,,yes,yes,no,no,no,2026-12-13
 "Suede SEO",suedeai.agency,F,"United States","North America","2 - 9","1 to 9 employees","Clutch",none,,,no,missing,,no,not found,no,no,no,2026-12-13
+"Sugar",sugarhelsinki.com,B,"Finland","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Sunny Side Up",ssu.co.jp,B,"Other (fewer than 10 in the index)","Asia-Pacific","404","250 or more employees","PRovoke Media Global Top 300",google,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Super User Studio",superuserstudio.com,B,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Supreme Group",supremegroup.ai,B,"","Not listed","300","250 or more employees","O'Dwyer's PR firm rankings",google,-all,5,no,none,,no,yes,no,no,no,2026-12-13
-"Surgence Labs",surgence.io,D,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,,,no,none,,yes,yes,no,no,no,2026-12-13
+"Surgence Labs",surgence.io,D,"United Arab Emirates","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",google,,,no,none,,yes,yes,no,no,no,2026-12-13
+"suxeedo GmbH",suxeedo.de,D,"Germany","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,missing,,no,yes,no,no,no,2026-12-13
 "Swerve",swervestrategic.com,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Swwim",weswwim.com,B,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,-all,1,no,none,,no,not found,no,no,no,2026-12-13
+"Talia Consulting",taliaconsulting.it,C,"Italy","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Talk Shop",talkshopmedia.com,A,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Tanot Solutions",tanotsolutions.com,F,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "TargetWeb",targetweb.ro,A,"Other (fewer than 10 in the index)","Rest of Europe","10 - 49","10 to 49 employees","Clutch",self,~all,4,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "Taylor",taylorstrategy.com,B,"United States","North America","100","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",barracuda,-all,8,no,none,,yes,yes,no,no,no,2026-12-13
 "Taylor Herring",taylorherring.com,B,"United Kingdom","United Kingdom and Ireland","54","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,5,no,none,,yes,not found,no,no,no,2026-12-13
+"TC Productions",tc-eventproductions.com,F,"Netherlands","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",google,,,no,missing,,no,not found,no,no,no,2026-12-13
 "TCF Team",thecrowdfundingformula.com,B,"","Not listed","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,none,,yes,yes,no,no,no,2026-12-13
-"Team Farner",farner.ch,B,"Other (fewer than 10 in the index)","Rest of Europe","660","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,5,no,none,,no,yes,no,no,no,2026-12-13
-"Team Lewis",teamlewis.com,B,"United States","North America","","Size not listed","PRovoke Media Global Top 300",mimecast,~all,10,no,none,,yes,yes,no,no,no,2026-12-13
+"TDUB Kommunikationsberatung",tdub.de,B,"Germany","Rest of Europe","9","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,10,yes,yes,no,no,no,2026-12-13
+"Team Farner",farner.ch,B,"Switzerland","Rest of Europe","660","250 or more employees","PRovoke Media Global Top 300",microsoft,-all,5,no,none,,no,yes,no,no,no,2026-12-13
+"Team Lewis",teamlewis.com,B,"United States","North America","41","10 to 49 employees","PRovoke Media Global Top 300; Sortlist PR category (UK and Europe)",mimecast,~all,10,no,none,,yes,yes,no,no,no,2026-12-13
+"Tejlmand Kommunikation",tejlmandkommunikation.dk,A,"Denmark","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,2,no,reject,,yes,not found,no,no,no,2026-12-13
 "Ten Speed",tenspeed.io,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,100,yes,yes,no,no,no,2026-12-13
 "TenXPR",tenxpr.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,,,no,none,,yes,yes,no,no,no,2026-12-13
 "The Ascendant Group",ascendantgroupbranding.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",proofpoint,~all,5,no,none,,yes,not found,no,no,no,2026-12-13
@@ -537,20 +915,26 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "The Brand Amp",thebrandamp.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,4,no,reject,,yes,yes,no,no,no,2026-12-13
 "The Brandon Agency",brandon.agency,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,3,no,none,100,yes,not found,no,no,no,2026-12-13
 "The Buzz Group",buzzgroup.com.au,A,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,reject,,yes,yes,no,no,no,2026-12-13
+"The Concept Partnership",theconceptpartnership.com,D,"Ireland","United Kingdom and Ireland","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,2,no,missing,,no,not found,no,no,no,2026-12-13
 "The Concierge Agency",theconciergeagency.com.au,D,"Australia","Asia-Pacific","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "The Dana Agency",thedanaagency.com,D,"United States","North America","25","10 to 49 employees","O'Dwyer's PR firm rankings",google,,,no,none,,no,yes,no,no,no,2026-12-13
 "The Ehrhardt Group",tegpr.com,A,"United States","North America","23","10 to 49 employees","O'Dwyer's PR firm rankings",proofpoint,-all,3,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"The Finest Public Relations",thefinest.nl,B,"Netherlands","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "The Firm Public Relations & Marketing",thefirmpr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",other,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"The Folk Group",thefolkgroup.com,B,"United Kingdom","United Kingdom and Ireland","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,quarantine,60,yes,yes,no,no,no,2026-12-13
 "The Hoffman Agency",hoffman.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,10,no,reject,,yes,yes,no,no,no,2026-12-13
 "The Hoyt Organization Inc.",hoytorg.com,A,"United States","North America","7","1 to 9 employees","O'Dwyer's PR firm rankings",microsoft,-all,6,no,quarantine,,no,yes,no,no,no,2026-12-13
+"The Lilybank Agency Ltd",thelilybankagency.co.uk,B,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "The McRae Agency",mcraeagency.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "The New Standard",tnsagency.com,B,"Other (fewer than 10 in the index)","Latin America","10 - 49","10 to 49 employees","Clutch",google,~all,10,no,reject,,yes,yes,no,no,no,2026-12-13
+"The Parlor",theparlor.be,B,"Belgium","Rest of Europe","9","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,100,yes,yes,no,no,no,2026-12-13
 "The PHA Group",thephagroup.com,B,"United Kingdom","United Kingdom and Ireland","87","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,9,no,none,,yes,yes,no,no,yes,2026-12-13
 "The Point Group",thepointgroup.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "The Pollack Group",pollackgroup.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
 "The Postcard Agency",thepostcardagency.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",microsoft,~all,6,no,none,100,yes,yes,no,no,no,2026-12-13
 "The PR Network",thepr.network,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,7,no,reject,,yes,yes,no,no,no,2026-12-13
 "THE REPUBLIK",therepublik.com,F,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"The Right Agency",rightagency.co.uk,D,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "The S3 Agency",thes3agency.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "The Shipyard Collective",turnerpr.com,C,"United States","North America","50","50 to 249 employees","O'Dwyer's PR firm rankings",microsoft,~all,13,yes,none,,yes,yes,no,no,no,2026-12-13
 "The Sway Effect",theswayeffect.com,A,"United States","North America","21","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,2,no,reject,100,yes,yes,no,no,no,2026-12-13
@@ -558,65 +942,111 @@ agency,domain,grade,hq_country,region,employees,size_band,sources,mx_provider,sp
 "The Uppr Hand",theupprhand.com,B,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "The Weber Shandwick Collective",webershandwick.com,A,"United States","North America","3,200","250 or more employees","PRovoke Media Global Top 300",proofpoint,-all,7,no,reject,,yes,not found,no,no,no,2026-12-13
 "The Weinbach Group",weinbachgroup.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,2,no,quarantine,100,no,yes,no,no,no,2026-12-13
+"The Wilful Group",thewilful.com,B,"United Kingdom","United Kingdom and Ireland","23","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,100,no,not found,no,no,no,2026-12-13
 "The Zimmerman Agency",zimmerman.com,B,"United States","North America","58","50 to 249 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",other,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "TheBestReputation",thebestreputation.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
-"theKOLLAB",thekollab.io,B,"Other (fewer than 10 in the index)","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"theKOLLAB",thekollab.io,B,"United Arab Emirates","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,2,no,none,,no,not found,no,no,no,2026-12-13
+"Theoria",theoria.it,C,"Italy","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,11,yes,none,,no,not found,no,no,no,2026-12-13
+"They Digital",theydigital.com,D,"Switzerland","Rest of Europe","210","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Think PR",thinkpr.dk,D,"Denmark","Rest of Europe","18","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Thomas Haegg PR and Communication",thomashagg.com,B,"Sweden","Rest of Europe","2","1 to 9 employees","Sortlist PR category (UK and Europe)",other,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "Thunderly Marketing",thunderlymarketing.com,B,"United States","North America","24","10 to 49 employees","O'Dwyer's PR firm rankings",google,~all,6,no,none,,yes,not found,no,no,no,2026-12-13
 "Tier One Partners",wearetierone.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",google,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
 "tiptop SEARCH + MARKETING",tiptopsm.com,D,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Tomic Communications",tomiccommunications.com,D,"","Not listed","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
+"Tonka Communications",tonka-pr.com,B,"Germany","Rest of Europe","42","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
 "Top Brand Worldwide™ (Experiential Marketing & Events)",topbrand.co,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Top of Mind PR",topofmind-pr.com,D,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,6,no,missing,,no,yes,no,no,no,2026-12-13
 "TopFire Media",topfiremedia.com,B,"United States","North America","2 - 9","1 to 9 employees","Clutch",google,~all,8,no,none,,yes,yes,no,no,no,2026-12-13
+"Toverihki",toverihki.fi,D,"Finland","Rest of Europe","196","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,4,no,missing,,no,not found,no,no,no,2026-12-13
 "tpf",tpf.london,F,"","Not listed","10 - 49","10 to 49 employees","Clutch",none,,,no,missing,,no,not found,no,no,no,2026-12-13
 "TRACCS",traccs.net,A,"Other (fewer than 10 in the index)","Middle East and Africa","","Size not listed","PRovoke Media Global Top 300",microsoft,-all,1,no,quarantine,100,yes,yes,no,no,no,2026-12-13
 "TRACE PRESENCE",tracepresence.in,B,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",other,~all,4,no,none,,yes,not found,no,no,no,2026-12-13
 "Traffic Brand Agency",traffic.com.au,D,"Australia","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,-all,3,no,missing,,no,yes,no,no,no,2026-12-13
 "Transform Comms",transformcomms.co.uk,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Treebeach PR",treebeachpr.se,A,"Sweden","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,1,no,quarantine,100,yes,not found,yes,no,no,2026-12-13
 "Trevelino/Keller",trevelinokeller.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,7,no,none,,yes,yes,no,no,no,2026-12-13
 "Tribe China",thetribechina.com,B,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
+"Tribera",tribera.com,B,"United Kingdom","United Kingdom and Ireland","27","10 to 49 employees","Sortlist PR category (UK and Europe)",mimecast,~all,8,no,none,,no,yes,no,no,no,2026-12-13
+"Trigger Oslo AS",trigger.no,A,"Norway","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"TRPR",tr-pr.co.uk,B,"United Kingdom","United Kingdom and Ireland","1","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,no,not found,no,no,no,2026-12-13
 "TruePoint Communications",truepointagency.com,A,"United States","North America","35","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,~all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
+"TrunkBBI",trunkbbi.com,B,"United Kingdom","United Kingdom and Ireland","80","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,~all,9,no,none,,yes,yes,no,no,no,2026-12-13
 "Tunheim",tunheim.com,D,"United States","North America","25","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,8,no,missing,,no,yes,no,no,no,2026-12-13
 "TURN HEADS GLOBAL LTD",turnheads.global,A,"United Kingdom","United Kingdom and Ireland","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "twentytwo & brand.",twentytwoandbrand.com,A,"","Not listed","10 - 49","10 to 49 employees","Clutch",microsoft,-all,4,no,quarantine,100,no,yes,no,no,no,2026-12-13
 "Tyto PR",tytopr.com,B,"United Kingdom","United Kingdom and Ireland","48","10 to 49 employees","PRovoke Media Global Top 300",microsoft,-all,2,no,none,,yes,yes,no,no,no,2026-12-13
+"Ufficio Stampa e Comunicazione Salvo Longo",ufficiostampaecomunicazione.com,D,"Italy","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,?all,1,no,missing,,no,not found,no,no,no,2026-12-13
+"Unearth PR",unearthpr.co.uk,D,"United Kingdom","United Kingdom and Ireland","2","1 to 9 employees","Sortlist PR category (UK and Europe)",google,,,no,none,,no,not found,no,no,no,2026-12-13
 "Uniquecorn Strategies",uniquecornpr.com,A,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,reject,,yes,not found,no,no,no,2026-12-13
+"united communications: PR and Digital Marketing Agency",united.de,D,"Germany","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,missing,,no,yes,no,no,no,2026-12-13
+"UP THERE, EVERYWHERE",upthereeverywhere.com,A,"Sweden","Rest of Europe","200","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,reject,,yes,yes,no,no,no,2026-12-13
 "UpHouse",uphouseinc.com,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,100,yes,yes,no,no,no,2026-12-13
 "UPRAISE Marketing + Public Relations",upraisepr.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,6,no,none,100,yes,yes,no,no,no,2026-12-13
 "Uproar by Moburst",uproarpr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "UpSpring",weareupspring.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,none,,no,yes,no,no,no,2026-12-13
+"Urban Rebel PR",urbanrebelpr.com,B,"United Kingdom","United Kingdom and Ireland","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,~all,9,no,none,,no,yes,no,no,no,2026-12-13
 "uSERP",userp.io,A,"United States","North America","50 - 249","50 to 249 employees","Clutch",google,~all,2,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"UX Connections",uxconnections.com,B,"United Kingdom","United Kingdom and Ireland","30","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "V2 Communications",v2comms.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch; O'Dwyer's PR firm rankings",microsoft,~all,9,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"V3rtice",v3rtice.com,A,"Spain","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,9,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Vaengad",vaengad.se,D,"Sweden","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,missing,,no,yes,no,no,no,2026-12-13
 "Vault Communications",vaultcommunications.com,A,"United States","North America","61","50 to 249 employees","PRovoke Media Global Top 300",microsoft,-all,3,no,reject,,yes,yes,no,no,no,2026-12-13
 "Vector",vectorinc.co.jp,B,"Other (fewer than 10 in the index)","Asia-Pacific","1,738","250 or more employees","PRovoke Media Global Top 300",google,~all,5,no,quarantine,25,yes,yes,no,no,no,2026-12-13
 "VenturePR",venturepr.com,F,"","Not listed","10 - 49","10 to 49 employees","Clutch",none,,,no,quarantine,,yes,not found,no,no,no,2026-12-13
+"Vesperia Solutions",vesperia.es,B,"Spain","Rest of Europe","1","1 to 9 employees","Sortlist PR category (UK and Europe)",other,~all,2,no,none,,no,not found,no,no,no,2026-12-13
 "Vested",fullyvested.com,D,"United States","North America","100","50 to 249 employees","O'Dwyer's PR firm rankings",google,~all,5,no,invalid,100,no,yes,no,no,no,2026-12-13
 "Victorious PR",victoriouspr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,6,no,quarantine,,yes,yes,yes,no,no,2026-12-13
+"Vindicta Digital Marketing Agency",vindictadigital.co.uk,D,"United Kingdom","United Kingdom and Ireland","16","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,3,no,missing,,no,not found,no,no,no,2026-12-13
 "Violet PR",violetpr.com,B,"United States","North America","20","10 to 49 employees","O'Dwyer's PR firm rankings",proofpoint,-all,4,no,none,,no,yes,no,no,no,2026-12-13
+"visavis Kommunikation AG",visavis.ag,B,"Switzerland","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,9,no,none,,no,yes,no,no,no,2026-12-13
+"Vision 2020 Group Canada",vision2020group.ca,D,"Canada","North America","99","50 to 249 employees","Sortlist PR category (UK and Europe)",other,~all,3,no,missing,,no,not found,no,no,no,2026-12-13
+"Visuable",visuable.co,B,"United Kingdom","United Kingdom and Ireland","9","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Vitruvian Agency",vitruvianagency.com,D,"United Arab Emirates","Middle East and Africa","40","10 to 49 employees","Sortlist PR category (UK and Europe)",other,~all,4,no,none,,no,yes,no,no,no,2026-12-13
 "VOCAB Communications",vocabcommunications.com,D,"Canada","North America","2 - 9","1 to 9 employees","Clutch",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Volume Public Relations",volumepr.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,2,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"VPGD Comunicazione und Marketing",vpgraphic.com,B,"Italy","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",self,~all,3,no,none,,no,yes,no,no,no,2026-12-13
 "WA Communications",wacomms.co.uk,D,"United Kingdom","United Kingdom and Ireland","60","50 to 249 employees","PRovoke Media Global Top 300",other,~all,5,no,missing,,no,yes,no,no,no,2026-12-13
+"Waechter Worldwide Partners GmbH",waechter.team,B,"Germany","Rest of Europe","40","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Wagstaff",wagstaffmktg.com,A,"","Not listed","24","10 to 49 employees","O'Dwyer's PR firm rankings",microsoft,~all,5,no,quarantine,,no,yes,no,no,no,2026-12-13
+"Wake up Communications",wakeup-communications.de,B,"Germany","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",other,-all,2,no,none,,no,yes,no,no,no,2026-12-13
 "Walker Sands",walkersands.com,A,"United States","North America","50 - 249","50 to 249 employees","Clutch; O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",google,~all,6,no,quarantine,,yes,yes,no,no,no,2026-12-13
+"Walkie Talkie",talkie.be,B,"Belgium","Rest of Europe","25","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,quarantine,90,no,yes,no,no,no,2026-12-13
 "Walther Kranz",waltherkranz.com,B,"Other (fewer than 10 in the index)","Middle East and Africa","10 - 49","10 to 49 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"Wangari Studio",wangaristudio.com,D,"Sweden","Rest of Europe","7","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Water & Wall",waterandwall.com,B,"United States","North America","10","10 to 49 employees","O'Dwyer's PR firm rankings",proofpoint,~all,3,no,none,100,yes,yes,no,no,no,2026-12-13
+"Watson and Co. Chartered Marketing",watsonsmarketing.com,D,"United Kingdom","United Kingdom and Ireland","5","1 to 9 employees","Sortlist PR category (UK and Europe)",self,-all,7,no,missing,,no,not found,no,no,no,2026-12-13
+"Way To Blue",waytoblue.com,B,"United Kingdom","United Kingdom and Ireland","65","50 to 249 employees","Sortlist PR category (UK and Europe)",other,-all,6,no,none,,no,yes,no,no,no,2026-12-13
+"WCS Agency",wcs.agency,C,"United Kingdom","United Kingdom and Ireland","11","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,8,no,none,,yes,yes,no,no,no,2026-12-13
+"We Boost Brands",weboostbrands.nl,B,"Netherlands","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,6,no,none,,no,not found,no,no,no,2026-12-13
 "We Feature You",wefeatureyou.com,D,"Canada","North America","2 - 9","1 to 9 employees","Clutch",other,~all,1,no,none,,no,not found,no,no,no,2026-12-13
 "We. Communications",we-worldwide.com,A,"United States","North America","1,201","250 or more employees","PRovoke Media Global Top 300",microsoft,~all,8,no,reject,100,yes,yes,no,no,no,2026-12-13
 "WebiMax",webimax.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,9,no,none,,yes,yes,no,no,no,2026-12-13
 "Wellblūm",wellblum.com,B,"United States","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,100,yes,yes,no,no,no,2026-12-13
+"Whispering Agency",whisperingagency.com,D,"France","Rest of Europe","4","1 to 9 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,missing,,no,not found,no,no,no,2026-12-13
 "Whiteboard Advisors",whiteboardadvisors.com,A,"United States","North America","10 - 49","10 to 49 employees","Clutch",microsoft,~all,6,no,quarantine,,yes,yes,no,no,no,2026-12-13
 "Whiteoaks International",whiteoaks.co.uk,B,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",microsoft,~all,6,no,none,,no,yes,no,no,no,2026-12-13
 "Wildfire",wildfirepr.com,C,"United Kingdom","United Kingdom and Ireland","34","10 to 49 employees","PRovoke Media Global Top 300",microsoft,-all,13,yes,none,,no,yes,no,no,no,2026-12-13
+"Wink Strategies",winkstrategies.com,B,"France","Rest of Europe","30","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Wise Reputation Maker Pvt Ltd",wisereputationmaker.com,A,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",other,-all,3,no,reject,,yes,not found,no,no,no,2026-12-13
+"Wonder We Want",wonderwewant.com,B,"Austria","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "WONDERHOODS K.K",wonderhoods.com,D,"Other (fewer than 10 in the index)","Asia-Pacific","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,missing,,no,yes,no,no,no,2026-12-13
 "WordHampton Public Relations",wordhampton.com,D,"United States","North America","4","1 to 9 employees","O'Dwyer's PR firm rankings",other,,,no,none,,no,not found,no,no,no,2026-12-13
+"Wordsmattr.io",wordsmattr.io,B,"Austria","Rest of Europe","12","10 to 49 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,yes,yes,no,no,no,2026-12-13
 "WORKHOUSE",workhousepr.com,F,"","Not listed","10 - 49","10 to 49 employees","Clutch",google,,,no,missing,,no,not found,no,no,no,2026-12-13
+"WPR",wpragency.co.uk,D,"United Kingdom","United Kingdom and Ireland","58","50 to 249 employees","Sortlist PR category (UK and Europe)",microsoft,~all,5,no,none,,no,yes,no,no,no,2026-12-13
+"wukonig.com",wukonig.com,A,"Austria","Rest of Europe","15","10 to 49 employees","Sortlist PR category (UK and Europe)",google,-all,6,no,quarantine,,yes,yes,yes,no,no,2026-12-13
 "Wyatt International",wyattinternational.com,A,"United Kingdom","United Kingdom and Ireland","29","10 to 49 employees","PRovoke Media Global Top 300",mimecast,-all,7,no,quarantine,100,no,yes,no,no,no,2026-12-13
+"XY Marketing Solutions",xyms.nl,B,"Netherlands","Rest of Europe","10","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,-all,4,no,none,100,yes,yes,no,no,no,2026-12-13
 "Yes&",yesandagency.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,~all,8,no,none,100,yes,yes,no,no,no,2026-12-13
-"Yours Sincerely",yourssincerely.online,D,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",google,,,no,none,,no,yes,no,no,no,2026-12-13
-"YouYaa",youyaa.com,A,"Other (fewer than 10 in the index)","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,4,no,reject,,yes,yes,no,no,no,2026-12-13
+"Yield Public Relations GmbH",yield.at,B,"Austria","Rest of Europe","20","10 to 49 employees","Sortlist PR category (UK and Europe)",microsoft,~all,5,no,none,,no,yes,no,no,no,2026-12-13
+"youEngine",youengine.be,A,"Belgium","Rest of Europe","8","1 to 9 employees","Sortlist PR category (UK and Europe)",microsoft,-all,2,no,quarantine,,no,not found,no,no,no,2026-12-13
+"Yours Sincerely",yourssincerely.online,D,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch; Sortlist PR category (UK and Europe)",google,,,no,none,,no,yes,no,no,no,2026-12-13
+"YouYaa",youyaa.com,A,"United Arab Emirates","Middle East and Africa","2 - 9","1 to 9 employees","Clutch",google,~all,4,no,reject,,yes,yes,no,no,no,2026-12-13
 "Yulu Public Relations",yulupr.com,B,"Canada","North America","10 - 49","10 to 49 employees","Clutch",google,~all,1,no,none,,yes,yes,no,no,no,2026-12-13
 "Zahara Marketing Agency for AI Marketing & Business Agents",zaharaconsult.com,A,"United Kingdom","United Kingdom and Ireland","10 - 49","10 to 49 employees","Clutch",self,~all,4,no,quarantine,,yes,not found,no,no,no,2026-12-13
 "Zapwater Communications",zapwater.com,A,"United States","North America","40","10 to 49 employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,~all,6,no,quarantine,100,yes,yes,no,no,no,2026-12-13
+"Zeeland Family",zeelandfamily.fi,B,"Finland","Rest of Europe","170","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,7,no,reject,10,no,yes,no,no,no,2026-12-13
 "Zeno Group",zenogroup.com,A,"United States","North America","750","250 or more employees","O'Dwyer's PR firm rankings; PRovoke Media Global Top 300",microsoft,-all,1,no,reject,,yes,yes,no,no,no,2026-12-13
 "Zerotrillion",zerotrillion.com,B,"United States","North America","50 - 249","50 to 249 employees","Clutch",microsoft,-all,1,no,none,,no,yes,no,no,no,2026-12-13
+"ZUID.",zuid.com,B,"Netherlands","Rest of Europe","50","50 to 249 employees","Sortlist PR category (UK and Europe)",google,~all,3,no,none,,no,yes,no,no,no,2026-12-13

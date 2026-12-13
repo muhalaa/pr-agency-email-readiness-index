@@ -1,11 +1,11 @@
 {
   "profile": "data-package",
   "name": "pr-agency-email-readiness-index",
-  "title": "PR & Communications Agency Email Readiness Index, 2026-12",
-  "version": "2026-12",
+  "title": "PR & Communications Agency Email Readiness Index, 2026-12b",
+  "version": "2026-12b",
   "created": "2026-12-13",
   "homepage": "https://roimaxi.com/research/pr-agency-email-readiness-index",
-  "description": "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 621 PR, communications and marketing-communications agency domains, read from public DNS on 13 December 2026 and graded A to F. By ROI Maximizer. Canonical page: https://roimaxi.com/research/pr-agency-email-readiness-index",
+  "description": "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 1,051 PR, communications and marketing-communications agency domains, read from public DNS on 13 December 2026 and graded A to F. By ROI Maximizer. Canonical page: https://roimaxi.com/research/pr-agency-email-readiness-index",
   "keywords": [
     "dataset",
     "public-relations",
@@ -43,6 +43,10 @@
       "path": "https://clutch.co/pr-firms"
     },
     {
+      "title": "Sortlist Public Relations (PR) category, United Kingdom and 13 European countries (read 2026-12-13)",
+      "path": "https://www.sortlist.com/public-relations"
+    },
+    {
       "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback), read 2026-12-13"
     }
   ],
@@ -50,13 +54,13 @@
     {
       "name": "pr-agency-email-readiness-index",
       "path": "data/pr-agency-email-readiness-index.csv",
-      "title": "PR agency email readiness: one row per agency domain, 2026-12",
-      "description": "621 graded agency domains with grade and each check.",
+      "title": "PR agency email readiness: one row per agency domain, 2026-12b",
+      "description": "1051 graded agency domains with grade and each check.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 110201,
-      "hash": "sha256:0302a059dcdb0205eff4386c610fa08a540ea322ba5b14e3aeb01e3337e3740b",
+      "bytes": 190663,
+      "hash": "sha256:a80847b60846fd209d25866f902893f35c45e0bddcc31520d74672af0ea52e73",
       "schema": {
         "fields": [
           {
@@ -145,13 +149,13 @@
     {
       "name": "pr-agency-email-readiness-aggregates",
       "path": "data/pr-agency-email-readiness-aggregates.csv",
-      "title": "PR agency email readiness: totals by size, region and source, 2026-12",
-      "description": "Aggregates for 621 graded domains; no agency named. Shares are of graded domains.",
+      "title": "PR agency email readiness: totals by size, region and source, 2026-12b",
+      "description": "17 aggregate rows: all agencies, and by listed size, region and source. No agency is named.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 2353,
-      "hash": "sha256:e551bf80b6631554e0c0d1c1bf2bd00d616e91eae3629a1d13d55277a8b8e097",
+      "bytes": 2544,
+      "hash": "sha256:5c664573270cf188e0126cdab907667eb47011ac9c19ab96016cf0f29a79d03c",
       "schema": {
         "fields": [
           {

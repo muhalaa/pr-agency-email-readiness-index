@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and link to the canonical page."
 type: dataset
-title: "PR & Communications Agency Email Readiness Index, 2026-12"
-abstract: "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 621 PR, communications and marketing-communications agency domains from the PRovoke Media Global Top 300, the O'Dwyer's 2026 PR firm rankings and Clutch's PR category, read from public DNS on 13 December 2026 and graded A to F. One row per agency, plus totals by size, region and source."
+title: "PR & Communications Agency Email Readiness Index, 2026-12b"
+abstract: "Email security setup (MX, SPF, DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 1,051 PR, communications and marketing-communications agency domains from the PRovoke Media Global Top 300, the O'Dwyer's 2026 PR firm rankings, Clutch's PR category and Sortlist's PR category for the UK and Europe, read from public DNS on 13 December 2026 and graded A to F. One row per agency, plus totals by size, region and source."
 authors:
   - name: "ROI Maximizer"
     website: "https://roimaxi.com"
-version: "2026-12"
+version: "2026-12b"
 date-released: "2026-12-13"
 license: CC-BY-4.0
 url: "https://roimaxi.com/research/pr-agency-email-readiness-index"
