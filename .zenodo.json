@@ -1,0 +1,49 @@
+{
+  "title": "PR & Communications Agency Email Readiness Index",
+  "upload_type": "dataset",
+  "description": "<p>Public DNS email records (MX, SPF and DMARC, with DKIM, BIMI, MTA-STS and TLS-RPT reported) of 1,051 PR, communications and marketing-communications agency domains, graded A to F by ROI Maximizer, records read 13 December 2026. Agencies come from the PRovoke Media Global Top 300, the O'Dwyer's 2026 PR firm rankings, Clutch's PR category and Sortlist's PR category for the UK and Europe. One row per agency, plus totals by listed size, region and source.</p><p>The data covers organisations and their public DNS records only; it contains no personal data. A grade describes what the published DNS records show on the read date, not how an organisation handles email in practice. Licence: CC BY 4.0. Credit: ROI Maximizer, with a link to the canonical page.</p><p>Canonical page, with method and grading rules: <a href=\"https://roimaxi.com/research/pr-agency-email-readiness-index\">https://roimaxi.com/research/pr-agency-email-readiness-index</a></p>",
+  "creators": [
+    {
+      "name": "ROI Maximizer"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "PR agencies",
+    "public relations",
+    "communications agencies",
+    "email security",
+    "email authentication",
+    "DMARC",
+    "SPF",
+    "MTA-STS",
+    "DNS",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://roimaxi.com/research/pr-agency-email-readiness-index",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/muhalaa/pr-agency-email-readiness-index",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/muhalaa/pr-agency-email-readiness-index",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/moealhosni/pr-agency-email-readiness-index-2026-12",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ]
+}
